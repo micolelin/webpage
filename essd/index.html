@@ -16,9 +16,13 @@ font-family:ui-sans-serif,-apple-system,"Helvetica Neue","PingFang TC","Noto San
 .num{font-variant-numeric:tabular-nums}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px 72px}
 header{background:var(--card);border-bottom:1px solid var(--line)}
-.head-in{max-width:960px;margin:0 auto;padding:18px 20px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.head-in{max-width:960px;margin:0 auto;padding:18px 20px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 h1{font-size:19px;font-weight:650;margin:0}
 .stamp{margin-left:auto;font-size:12.5px;color:var(--ink-3)}
+.stale{font-size:11.5px;font-weight:600;color:#7a4a00;background:#fdf0d3;border:1px solid #f2d79a;
+padding:2px 9px;border-radius:999px}
+:root[data-theme="dark"] .stale{color:#fab219;background:#3a2f14;border-color:#5e4a1c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stale{color:#fab219;background:#3a2f14;border-color:#5e4a1c}}
 nav{background:var(--card);border-bottom:1px solid var(--line)}
 .tabs{max-width:960px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto}
 .tab{font-size:14px;font-weight:550;padding:11px 14px;white-space:nowrap;color:var(--ink-3);border-bottom:2px solid transparent}
@@ -47,7 +51,7 @@ svg.chart{width:100%;height:auto;display:block}
 .legend span{display:inline-flex;align-items:center;gap:7px}
 .lsw{width:22px;height:0;border-top:2px solid var(--s1);display:inline-block}
 .lsw.o{border-color:var(--s2)}.lsw.g{border-color:var(--s3)}
-.lsw.dash{border-top-style:dashed;opacity:.6}
+.lsw.dash{border-top-style:dashed}
 .tip{position:absolute;pointer-events:none;opacity:0;transition:opacity .12s;background:var(--card);
 border:1px solid var(--line-strong);border-radius:8px;padding:9px 12px;font-size:12.5px;
 box-shadow:0 6px 18px rgba(0,0,0,.13);white-space:nowrap;z-index:3}
@@ -70,7 +74,8 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
 
 <header><div class="head-in">
   <h1>eSSD 顆粒與成品價差</h1>
-  <span class="stamp num">顆粒現貨截至 08/09　成品與 TLC/QLC 截至 08/18</span>
+  
+  <span class="stamp num">自動更新於 2026-08-23 00:14（台北時間）</span>
 </div></header>
 <nav><div class="tabs">
   <span class="tab on">價格</span><span class="tab todo">作戰台</span><span class="tab todo">戰情室</span>
@@ -81,67 +86,90 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
 
 <section style="padding-top:26px">
   <h2>圖一　每 TB 價格：顆粒 vs 成品</h2>
-  <p class="sub">兩條線同單位（US$／TB），同一個 Y 軸。顆粒是你的成本地板，成品是市場願意付的價。</p>
+  <p class="sub">同單位（US$／TB）、同一個 Y 軸，近 12 週。顆粒是成本地板，成品是市場願意付的價。</p>
   <div class="card">
     <div class="hero">
-      <div class="col"><span class="lab"><i class="key" style="background:var(--s1)"></i>NAND 顆粒（08/09）</span>
-        <span><span class="big">338</span><span class="unit">US$/TB</span></span>
-        <span class="sm">週 <span class="mv up">▲4.97%</span>　512Gb TLC wafer ×16</span></div>
-      <div class="col"><span class="lab"><i class="key" style="background:var(--s2)"></i>OEM 成品 SSD（08/18）</span>
+      <div class="col"><span class="lab"><i class="key" style="background:var(--s1)"></i>CFM 顆粒（2026-08-18）</span>
+        <span><span class="big">360</span><span class="unit">US$/TB</span></span>
+        <span class="sm">512Gb TLC ×16</span></div>
+      <div class="col"><span class="lab"><i class="key" style="background:var(--s2)"></i>OEM 成品 SSD（2026-08-18）</span>
         <span><span class="big">230</span><span class="unit">US$/TB</span></span>
-        <span class="sm">已連 8 週持平　1TB PCIe 4.0</span></div>
+        <span class="sm">1TB PCIe 4.0</span></div>
       <div class="col"><span class="lab">價差</span>
-        <span><span class="big up">+108</span><span class="unit">US$/TB</span></span>
-        <span class="sm">顆粒高於成品，成本倒掛</span></div>
+        <span><span class="big">+130</span><span class="unit">US$/TB</span></span>
+        <span class="sm">顆粒高於成品 US$130</span></div>
     </div>
     <div class="chartbox"><svg class="chart" viewBox="0 0 780 300" role="img" aria-label="NAND 顆粒與 OEM 成品 SSD 每 TB 價格">
-      <line x1="68" y1="228.2" x2="754" y2="228.2" stroke="var(--line)"/><text x="58" y="232.2" text-anchor="end" class="ax">200</text>
-      <line x1="68" y1="195.3" x2="754" y2="195.3" stroke="var(--line)"/><text x="58" y="199.3" text-anchor="end" class="ax">225</text>
-      <line x1="68" y1="162.4" x2="754" y2="162.4" stroke="var(--line)"/><text x="58" y="166.4" text-anchor="end" class="ax">250</text>
-      <line x1="68" y1="129.4" x2="754" y2="129.4" stroke="var(--line)"/><text x="58" y="133.4" text-anchor="end" class="ax">275</text>
-      <line x1="68" y1="96.5" x2="754" y2="96.5" stroke="var(--line)"/><text x="58" y="100.5" text-anchor="end" class="ax">300</text>
-      <line x1="68" y1="63.5" x2="754" y2="63.5" stroke="var(--line)"/><text x="58" y="67.5" text-anchor="end" class="ax">325</text>
-      <line x1="68" y1="30.6" x2="754" y2="30.6" stroke="var(--line)"/><text x="58" y="34.6" text-anchor="end" class="ax">350</text>
-      <line x1="68.0" y1="228.2" x2="130.4" y2="228.2" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="130.4" y1="228.2" x2="192.7" y2="228.2" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="192.7" y1="228.2" x2="255.1" y2="228.2" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="255.1" y1="228.2" x2="317.5" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="317.5" y1="188.7" x2="379.8" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="379.8" y1="188.7" x2="442.2" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="442.2" y1="188.7" x2="504.5" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="504.5" y1="188.7" x2="566.9" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="566.9" y1="188.7" x2="629.3" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="629.3" y1="188.7" x2="691.6" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="691.6" y1="188.7" x2="754.0" y2="188.7" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="121.5" y1="56.7" x2="183.8" y2="39.9" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="183.8" y1="39.9" x2="246.2" y2="68.7" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="246.2" y1="68.7" x2="308.5" y2="73.0" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="308.5" y1="73.0" x2="370.9" y2="85.0" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="370.9" y1="85.0" x2="495.6" y2="92.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4" opacity=".55"/>
-      <line x1="495.6" y1="92.6" x2="558.0" y2="85.9" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="558.0" y1="85.9" x2="673.8" y2="46.4" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4" opacity=".55"/>
-      <circle class="pt" cx="68.0" cy="228.2" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06-02" data-v="200.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="130.4" cy="228.2" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06-09" data-v="200.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="192.7" cy="228.2" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06-16" data-v="200.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="255.1" cy="228.2" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06-23" data-v="200.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="317.5" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06-30" data-v="230.00" data-x="1TB 整機週報價" data-c="15.00"/>
-      <circle class="pt" cx="379.8" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07-07" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="442.2" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07-14" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="504.5" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07-21" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="566.9" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07-28" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="629.3" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08-04" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="691.6" cy="188.7" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08-11" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <circle class="pt" cx="754.0" cy="188.7" r="5" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08-18" data-v="230.00" data-x="1TB 整機週報價" data-c="0.00"/>
-      <text x="744.0" y="212.7" text-anchor="end" class="endlab" fill="var(--s2)">成品 $230</text>
-      <circle class="pt" cx="121.5" cy="56.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="06-08" data-v="330.21" data-x="US$ 20.638 / 512Gb wafer" data-c="-0.22"/>
-      <circle class="pt" cx="183.8" cy="39.9" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="06-15" data-v="342.90" data-x="US$ 21.431 / 512Gb wafer" data-c="-1.00"/>
-      <circle class="pt" cx="246.2" cy="68.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="06-22" data-v="321.10" data-x="US$ 20.069 / 512Gb wafer" data-c="-1.77"/>
-      <circle class="pt" cx="308.5" cy="73.0" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="06-29" data-v="317.79" data-x="US$ 19.862 / 512Gb wafer" data-c="-1.03"/>
-      <circle class="pt" cx="370.9" cy="85.0" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="07-06" data-v="308.69" data-x="US$ 19.293 / 512Gb wafer" data-c="-2.87"/>
-      <circle class="pt" cx="495.6" cy="92.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="07-20" data-v="302.90" data-x="US$ 18.931 / 512Gb wafer" data-c="-1.28"/>
-      <circle class="pt" cx="558.0" cy="85.9" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="07-27" data-v="308.00" data-x="US$ 19.25 / 512Gb wafer" data-c="+1.69"/>
-      <circle class="pt" cx="673.8" cy="46.4" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="NAND 顆粒 512Gb TLC wafer" data-w="08-09" data-v="338.00" data-x="US$ 21.125 / 512Gb wafer" data-c="+4.97"/>
-      <text x="663.8" y="33.4" text-anchor="end" class="endlab" fill="var(--s1)">顆粒 $338</text>
+      <line x1="68" y1="218.2" x2="754" y2="218.2" stroke="var(--line)"/><text x="58" y="222.2" text-anchor="end" class="ax">210</text>
+      <line x1="68" y1="184.9" x2="754" y2="184.9" stroke="var(--line)"/><text x="58" y="188.9" text-anchor="end" class="ax">240</text>
+      <line x1="68" y1="151.6" x2="754" y2="151.6" stroke="var(--line)"/><text x="58" y="155.6" text-anchor="end" class="ax">270</text>
+      <line x1="68" y1="118.2" x2="754" y2="118.2" stroke="var(--line)"/><text x="58" y="122.2" text-anchor="end" class="ax">300</text>
+      <line x1="68" y1="84.9" x2="754" y2="84.9" stroke="var(--line)"/><text x="58" y="88.9" text-anchor="end" class="ax">330</text>
+      <line x1="68" y1="51.6" x2="754" y2="51.6" stroke="var(--line)"/><text x="58" y="55.6" text-anchor="end" class="ax">360</text>
+      <line x1="68.0" y1="229.3" x2="130.4" y2="229.3" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="130.4" y1="229.3" x2="192.7" y2="229.3" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="192.7" y1="229.3" x2="255.1" y2="229.3" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="255.1" y1="229.3" x2="317.5" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="317.5" y1="196.0" x2="379.8" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="379.8" y1="196.0" x2="442.2" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="442.2" y1="196.0" x2="504.5" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="504.5" y1="196.0" x2="566.9" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="566.9" y1="196.0" x2="629.3" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="629.3" y1="196.0" x2="691.6" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="691.6" y1="196.0" x2="754.0" y2="196.0" stroke="var(--s2)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="121.5" y1="84.7" x2="183.8" y2="70.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="183.8" y1="70.6" x2="246.2" y2="94.8" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="246.2" y1="94.8" x2="308.5" y2="98.5" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="308.5" y1="98.5" x2="370.9" y2="108.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="370.9" y1="108.6" x2="495.6" y2="115.0" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="495.6" y1="115.0" x2="558.0" y2="109.3" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="558.0" y1="109.3" x2="673.8" y2="76.0" stroke="var(--s1)" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+      <line x1="68.0" y1="42.7" x2="130.4" y2="42.7" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="130.4" y1="42.7" x2="192.7" y2="42.7" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="192.7" y1="42.7" x2="255.1" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="255.1" y1="51.6" x2="317.5" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="317.5" y1="51.6" x2="379.8" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="379.8" y1="51.6" x2="442.2" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="442.2" y1="51.6" x2="504.5" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="504.5" y1="51.6" x2="566.9" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="566.9" y1="51.6" x2="629.3" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="629.3" y1="51.6" x2="691.6" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="691.6" y1="51.6" x2="754.0" y2="51.6" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <circle class="pt" cx="68.0" cy="229.3" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06/02" data-v="200.00" data-x="US$ 200.00 原始報價（2026-06-02）" data-c="0.00"/>
+      <circle class="pt" cx="130.4" cy="229.3" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06/09" data-v="200.00" data-x="US$ 200.00 原始報價（2026-06-09）" data-c="0.00"/>
+      <circle class="pt" cx="192.7" cy="229.3" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06/16" data-v="200.00" data-x="US$ 200.00 原始報價（2026-06-16）" data-c="0.00"/>
+      <circle class="pt" cx="255.1" cy="229.3" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06/23" data-v="200.00" data-x="US$ 200.00 原始報價（2026-06-23）" data-c="0.00"/>
+      <circle class="pt" cx="317.5" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="06/30" data-v="230.00" data-x="US$ 230.00 原始報價（2026-06-30）" data-c="0.00"/>
+      <circle class="pt" cx="379.8" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07/07" data-v="230.00" data-x="US$ 230.00 原始報價（2026-07-07）" data-c="0.00"/>
+      <circle class="pt" cx="442.2" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07/14" data-v="230.00" data-x="US$ 230.00 原始報價（2026-07-14）" data-c="0.00"/>
+      <circle class="pt" cx="504.5" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07/21" data-v="230.00" data-x="US$ 230.00 原始報價（2026-07-21）" data-c="0.00"/>
+      <circle class="pt" cx="566.9" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="07/28" data-v="230.00" data-x="US$ 230.00 原始報價（2026-07-28）" data-c="0.00"/>
+      <circle class="pt" cx="629.3" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08/04" data-v="230.00" data-x="US$ 230.00 原始報價（2026-08-04）" data-c="0.00"/>
+      <circle class="pt" cx="691.6" cy="196.0" r="4" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08/11" data-v="230.00" data-x="US$ 230.00 原始報價（2026-08-11）" data-c="0.00"/>
+      <circle class="pt" cx="754.0" cy="196.0" r="5" fill="var(--s2)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="OEM 成品 SSD 1TB PCIe 4.0" data-w="08/18" data-v="230.00" data-x="US$ 230.00 原始報價（2026-08-18）" data-c="0.00"/>
+      <text x="744.0" y="220.0" text-anchor="end" class="endlab" fill="var(--s2)">成品 $230</text>
+      <circle class="pt" cx="121.5" cy="84.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="06/08" data-v="330.21" data-x="US$ 20.638 / 512Gb（TrendForce 週報）" data-c="-0.22"/>
+      <circle class="pt" cx="183.8" cy="70.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="06/15" data-v="342.90" data-x="US$ 21.431 / 512Gb（TrendForce 週報）" data-c="-1.00"/>
+      <circle class="pt" cx="246.2" cy="94.8" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="06/22" data-v="321.10" data-x="US$ 20.069 / 512Gb（TrendForce 週報）" data-c="-1.77"/>
+      <circle class="pt" cx="308.5" cy="98.5" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="06/29" data-v="317.79" data-x="US$ 19.862 / 512Gb（TrendForce 週報）" data-c="-1.03"/>
+      <circle class="pt" cx="370.9" cy="108.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="07/06" data-v="308.69" data-x="US$ 19.293 / 512Gb（TrendForce 週報）" data-c="-2.87"/>
+      <circle class="pt" cx="495.6" cy="115.0" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="07/20" data-v="302.90" data-x="US$ 18.931 / 512Gb（TrendForce 週報）" data-c="-1.28"/>
+      <circle class="pt" cx="558.0" cy="109.3" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="07/27" data-v="308.00" data-x="US$ 19.25 / 512Gb（TrendForce 週報）" data-c="+1.69"/>
+      <circle class="pt" cx="673.8" cy="76.0" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="TrendForce 512Gb TLC 週報（手動）" data-w="08/09" data-v="338.00" data-x="US$ 21.125 / 512Gb（TrendForce 週報）" data-c="+4.97"/>
+      <text x="663.8" y="50.0" text-anchor="end" class="endlab" fill="var(--s1)">TF $338</text>
+      <circle class="pt" cx="68.0" cy="42.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="06/02" data-v="368.00" data-x="US$ 23.00 原始報價（2026-06-02）" data-c="0.00"/>
+      <circle class="pt" cx="130.4" cy="42.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="06/09" data-v="368.00" data-x="US$ 23.00 原始報價（2026-06-09）" data-c="0.00"/>
+      <circle class="pt" cx="192.7" cy="42.7" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="06/16" data-v="368.00" data-x="US$ 23.00 原始報價（2026-06-16）" data-c="0.00"/>
+      <circle class="pt" cx="255.1" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="06/23" data-v="360.00" data-x="US$ 22.50 原始報價（2026-06-23）" data-c="0.00"/>
+      <circle class="pt" cx="317.5" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="06/30" data-v="360.00" data-x="US$ 22.50 原始報價（2026-06-30）" data-c="0.00"/>
+      <circle class="pt" cx="379.8" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="07/07" data-v="360.00" data-x="US$ 22.50 原始報價（2026-07-07）" data-c="0.00"/>
+      <circle class="pt" cx="442.2" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="07/14" data-v="360.00" data-x="US$ 22.50 原始報價（2026-07-14）" data-c="0.00"/>
+      <circle class="pt" cx="504.5" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="07/21" data-v="360.00" data-x="US$ 22.50 原始報價（2026-07-21）" data-c="0.00"/>
+      <circle class="pt" cx="566.9" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="07/28" data-v="360.00" data-x="US$ 22.50 原始報價（2026-07-28）" data-c="0.00"/>
+      <circle class="pt" cx="629.3" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="08/04" data-v="360.00" data-x="US$ 22.50 原始報價（2026-08-04）" data-c="0.00"/>
+      <circle class="pt" cx="691.6" cy="51.6" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="08/11" data-v="360.00" data-x="US$ 22.50 原始報價（2026-08-11）" data-c="0.00"/>
+      <circle class="pt" cx="754.0" cy="51.6" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="CFM 512Gb TLC 顆粒" data-w="08/18" data-v="360.00" data-x="US$ 22.50 原始報價（2026-08-18）" data-c="0.00"/>
+      <text x="744.0" y="38.6" text-anchor="end" class="endlab" fill="var(--s1)">顆粒 $360</text>
       <text x="68.0" y="270" text-anchor="middle" class="ax">06/02</text>
       <text x="192.7" y="270" text-anchor="middle" class="ax">06/16</text>
       <text x="317.5" y="270" text-anchor="middle" class="ax">06/30</text>
@@ -152,9 +180,9 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
       <text x="14" y="26" class="ax">US$/TB</text>
       </svg><div class="tip"></div></div>
     <div class="legend">
-      <span><i class="lsw"></i>NAND 顆粒　TrendForce 512Gb TLC wafer 現貨價 ×16</span>
-      <span><i class="lsw o"></i>OEM 成品　CFM SSD 1TB PCIe 4.0 週報價</span>
-      <span><i class="lsw dash"></i>虛線＝該週來源未發布</span>
+      <span><i class="lsw"></i>CFM 512Gb TLC 顆粒 ×16　自動更新</span>
+      <span><i class="lsw o"></i>CFM OEM SSD 1TB PCIe 4.0　自動更新</span>
+      <span><i class="lsw dash"></i>TrendForce 512Gb TLC 週報　手動，最後 2026-08-09（14 天前）</span>
     </div>
   </div>
 </section>
@@ -164,69 +192,69 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
   <p class="sub">同為 1Tb 顆粒，換算每 TB（×8）。客戶問「QLC 比 TLC 便宜多少」，答案就在這條縫裡。</p>
   <div class="card">
     <div class="hero">
-      <div class="col"><span class="lab"><i class="key" style="background:var(--s1)"></i>1Tb TLC（08/18）</span>
-        <span><span class="big">232</span><span class="unit">US$/TB</span></span>
-        <span class="sm">6 月以來未動，3/12 由 $25 跳到 $29</span></div>
-      <div class="col"><span class="lab"><i class="key" style="background:var(--s3)"></i>1Tb QLC（08/18）</span>
-        <span><span class="big">212</span><span class="unit">US$/TB</span></span>
-        <span class="sm">6 月下旬由 $216 降至 $212 後持平</span></div>
+      <div class="col"><span class="lab"><i class="key" style="background:var(--s1)"></i>1Tb TLC</span>
+        <span><span class="big">232</span><span class="unit">US$/TB</span></span></div>
+      <div class="col"><span class="lab"><i class="key" style="background:var(--s3)"></i>1Tb QLC</span>
+        <span><span class="big">212</span><span class="unit">US$/TB</span></span></div>
       <div class="col"><span class="lab">QLC 便宜多少</span>
         <span><span class="big">8.6</span><span class="unit">%</span></span>
         <span class="sm">每 TB 只差 US$ 20</span></div>
     </div>
     <div class="chartbox"><svg class="chart" viewBox="0 0 780 300" role="img" aria-label="1Tb TLC 與 1Tb QLC 顆粒每 TB 價格">
-      <line x1="68" y1="216.0" x2="754" y2="216.0" stroke="var(--line)"/><text x="58" y="220.0" text-anchor="end" class="ax">210</text>
-      <line x1="68" y1="184.0" x2="754" y2="184.0" stroke="var(--line)"/><text x="58" y="188.0" text-anchor="end" class="ax">215</text>
-      <line x1="68" y1="152.0" x2="754" y2="152.0" stroke="var(--line)"/><text x="58" y="156.0" text-anchor="end" class="ax">220</text>
-      <line x1="68" y1="120.0" x2="754" y2="120.0" stroke="var(--line)"/><text x="58" y="124.0" text-anchor="end" class="ax">225</text>
-      <line x1="68" y1="88.0" x2="754" y2="88.0" stroke="var(--line)"/><text x="58" y="92.0" text-anchor="end" class="ax">230</text>
-      <line x1="68" y1="56.0" x2="754" y2="56.0" stroke="var(--line)"/><text x="58" y="60.0" text-anchor="end" class="ax">235</text>
-      <line x1="68.0" y1="75.2" x2="130.4" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="130.4" y1="75.2" x2="192.7" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="192.7" y1="75.2" x2="255.1" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="255.1" y1="75.2" x2="317.5" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="317.5" y1="75.2" x2="379.8" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="379.8" y1="75.2" x2="442.2" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="442.2" y1="75.2" x2="504.5" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="504.5" y1="75.2" x2="566.9" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="566.9" y1="75.2" x2="629.3" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="629.3" y1="75.2" x2="691.6" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="691.6" y1="75.2" x2="754.0" y2="75.2" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="68.0" y1="177.6" x2="130.4" y2="177.6" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="130.4" y1="177.6" x2="192.7" y2="177.6" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="192.7" y1="177.6" x2="255.1" y2="177.6" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="255.1" y1="177.6" x2="379.8" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4" opacity=".55"/>
-      <line x1="379.8" y1="203.2" x2="442.2" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="442.2" y1="203.2" x2="504.5" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="504.5" y1="203.2" x2="566.9" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="566.9" y1="203.2" x2="629.3" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="629.3" y1="203.2" x2="691.6" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="691.6" y1="203.2" x2="754.0" y2="203.2" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
-      <circle class="pt" cx="68.0" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06-02" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="130.4" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06-09" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="192.7" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06-16" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="255.1" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06-23" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="317.5" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06-30" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="379.8" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07-07" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="442.2" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07-14" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="504.5" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07-21" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="566.9" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07-28" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="629.3" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08-04" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="691.6" cy="75.2" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08-11" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="754.0" cy="75.2" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08-18" data-v="232.00" data-x="US$ 29.00 / 1Tb" data-c="0.00"/>
-      <text x="744.0" y="62.2" text-anchor="end" class="endlab" fill="var(--s1)">TLC $232</text>
-      <circle class="pt" cx="68.0" cy="177.6" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06-02" data-v="216.00" data-x="US$ 27.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="130.4" cy="177.6" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06-09" data-v="216.00" data-x="US$ 27.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="192.7" cy="177.6" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06-16" data-v="216.00" data-x="US$ 27.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="255.1" cy="177.6" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06-23" data-v="216.00" data-x="US$ 27.00 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="379.8" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07-07" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="-1.85"/>
-      <circle class="pt" cx="442.2" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07-14" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="504.5" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07-21" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="566.9" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07-28" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="629.3" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08-04" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="691.6" cy="203.2" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08-11" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <circle class="pt" cx="754.0" cy="203.2" r="5" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08-18" data-v="212.00" data-x="US$ 26.50 / 1Tb" data-c="0.00"/>
-      <text x="744.0" y="227.2" text-anchor="end" class="endlab" fill="var(--s3)">QLC $212</text>
+      <line x1="68" y1="232.7" x2="754" y2="232.7" stroke="var(--line)"/><text x="58" y="236.7" text-anchor="end" class="ax">203</text>
+      <line x1="68" y1="197.1" x2="754" y2="197.1" stroke="var(--line)"/><text x="58" y="201.1" text-anchor="end" class="ax">210</text>
+      <line x1="68" y1="161.5" x2="754" y2="161.5" stroke="var(--line)"/><text x="58" y="165.5" text-anchor="end" class="ax">217</text>
+      <line x1="68" y1="125.8" x2="754" y2="125.8" stroke="var(--line)"/><text x="58" y="129.8" text-anchor="end" class="ax">224</text>
+      <line x1="68" y1="90.2" x2="754" y2="90.2" stroke="var(--line)"/><text x="58" y="94.2" text-anchor="end" class="ax">231</text>
+      <line x1="68" y1="54.5" x2="754" y2="54.5" stroke="var(--line)"/><text x="58" y="58.5" text-anchor="end" class="ax">238</text>
+      <line x1="68.0" y1="85.1" x2="130.4" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="130.4" y1="85.1" x2="192.7" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="192.7" y1="85.1" x2="255.1" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="255.1" y1="85.1" x2="317.5" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="317.5" y1="85.1" x2="379.8" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="379.8" y1="85.1" x2="442.2" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="442.2" y1="85.1" x2="504.5" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="504.5" y1="85.1" x2="566.9" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="566.9" y1="85.1" x2="629.3" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="629.3" y1="85.1" x2="691.6" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="691.6" y1="85.1" x2="754.0" y2="85.1" stroke="var(--s1)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="68.0" y1="166.5" x2="130.4" y2="166.5" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="130.4" y1="166.5" x2="192.7" y2="166.5" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="192.7" y1="166.5" x2="255.1" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="255.1" y1="186.9" x2="317.5" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="317.5" y1="186.9" x2="379.8" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="379.8" y1="186.9" x2="442.2" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="442.2" y1="186.9" x2="504.5" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="504.5" y1="186.9" x2="566.9" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="566.9" y1="186.9" x2="629.3" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="629.3" y1="186.9" x2="691.6" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="691.6" y1="186.9" x2="754.0" y2="186.9" stroke="var(--s3)" stroke-width="2" stroke-linecap="round"/>
+      <circle class="pt" cx="68.0" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06/02" data-v="232.00" data-x="US$ 29.00 原始報價（2026-06-02）" data-c="0.00"/>
+      <circle class="pt" cx="130.4" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06/09" data-v="232.00" data-x="US$ 29.00 原始報價（2026-06-09）" data-c="0.00"/>
+      <circle class="pt" cx="192.7" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06/16" data-v="232.00" data-x="US$ 29.00 原始報價（2026-06-16）" data-c="0.00"/>
+      <circle class="pt" cx="255.1" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06/23" data-v="232.00" data-x="US$ 29.00 原始報價（2026-06-23）" data-c="0.00"/>
+      <circle class="pt" cx="317.5" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="06/30" data-v="232.00" data-x="US$ 29.00 原始報價（2026-06-30）" data-c="0.00"/>
+      <circle class="pt" cx="379.8" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07/07" data-v="232.00" data-x="US$ 29.00 原始報價（2026-07-07）" data-c="0.00"/>
+      <circle class="pt" cx="442.2" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07/14" data-v="232.00" data-x="US$ 29.00 原始報價（2026-07-14）" data-c="0.00"/>
+      <circle class="pt" cx="504.5" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07/21" data-v="232.00" data-x="US$ 29.00 原始報價（2026-07-21）" data-c="0.00"/>
+      <circle class="pt" cx="566.9" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="07/28" data-v="232.00" data-x="US$ 29.00 原始報價（2026-07-28）" data-c="0.00"/>
+      <circle class="pt" cx="629.3" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08/04" data-v="232.00" data-x="US$ 29.00 原始報價（2026-08-04）" data-c="0.00"/>
+      <circle class="pt" cx="691.6" cy="85.1" r="4" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08/11" data-v="232.00" data-x="US$ 29.00 原始報價（2026-08-11）" data-c="0.00"/>
+      <circle class="pt" cx="754.0" cy="85.1" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb TLC 顆粒" data-w="08/18" data-v="232.00" data-x="US$ 29.00 原始報價（2026-08-18）" data-c="0.00"/>
+      <text x="744.0" y="72.1" text-anchor="end" class="endlab" fill="var(--s1)">TLC $232</text>
+      <circle class="pt" cx="68.0" cy="166.5" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06/02" data-v="216.00" data-x="US$ 27.00 原始報價（2026-06-02）" data-c="0.00"/>
+      <circle class="pt" cx="130.4" cy="166.5" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06/09" data-v="216.00" data-x="US$ 27.00 原始報價（2026-06-09）" data-c="0.00"/>
+      <circle class="pt" cx="192.7" cy="166.5" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06/16" data-v="216.00" data-x="US$ 27.00 原始報價（2026-06-16）" data-c="0.00"/>
+      <circle class="pt" cx="255.1" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06/23" data-v="212.00" data-x="US$ 26.50 原始報價（2026-06-23）" data-c="0.00"/>
+      <circle class="pt" cx="317.5" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="06/30" data-v="212.00" data-x="US$ 26.50 原始報價（2026-06-30）" data-c="0.00"/>
+      <circle class="pt" cx="379.8" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07/07" data-v="212.00" data-x="US$ 26.50 原始報價（2026-07-07）" data-c="0.00"/>
+      <circle class="pt" cx="442.2" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07/14" data-v="212.00" data-x="US$ 26.50 原始報價（2026-07-14）" data-c="0.00"/>
+      <circle class="pt" cx="504.5" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07/21" data-v="212.00" data-x="US$ 26.50 原始報價（2026-07-21）" data-c="0.00"/>
+      <circle class="pt" cx="566.9" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="07/28" data-v="212.00" data-x="US$ 26.50 原始報價（2026-07-28）" data-c="0.00"/>
+      <circle class="pt" cx="629.3" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08/04" data-v="212.00" data-x="US$ 26.50 原始報價（2026-08-04）" data-c="0.00"/>
+      <circle class="pt" cx="691.6" cy="186.9" r="4" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08/11" data-v="212.00" data-x="US$ 26.50 原始報價（2026-08-11）" data-c="0.00"/>
+      <circle class="pt" cx="754.0" cy="186.9" r="5" fill="var(--s3)" stroke="var(--card)" stroke-width="2" tabindex="0" data-s="1Tb QLC 顆粒" data-w="08/18" data-v="212.00" data-x="US$ 26.50 原始報價（2026-08-18）" data-c="0.00"/>
+      <text x="744.0" y="210.9" text-anchor="end" class="endlab" fill="var(--s3)">QLC $212</text>
       <text x="68.0" y="270" text-anchor="middle" class="ax">06/02</text>
       <text x="192.7" y="270" text-anchor="middle" class="ax">06/16</text>
       <text x="317.5" y="270" text-anchor="middle" class="ax">06/30</text>
@@ -237,79 +265,97 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
       <text x="14" y="26" class="ax">US$/TB</text>
       </svg><div class="tip"></div></div>
     <div class="legend">
-      <span><i class="lsw"></i>1Tb TLC　CFM 顆粒報價 ×8</span>
-      <span><i class="lsw g"></i>1Tb QLC　CFM 顆粒報價 ×8</span>
-      <span><i class="lsw g dash"></i>虛線＝調降發生在 6/24–6/30 之間，確切日期未取得</span>
+      <span><i class="lsw"></i>1Tb TLC　CFM 顆粒報價 ×8　自動更新</span>
+      <span><i class="lsw g"></i>1Tb QLC　CFM 顆粒報價 ×8　自動更新</span>
     </div>
   </div>
 </section>
 
 <section>
-  <h2>這兩張圖在說什麼</h2>
-  <div class="warn"><b>圖一：成本倒掛了。</b> 顆粒每 TB US$338，成品 OEM SSD 每 TB 只有 US$230——原料比成品貴 US$108。兩種可能：成品報價還沒反映顆粒飆漲（模組廠在出舊庫存），或兩邊統計口徑不同。若是前者，顆粒 7/20 觸底後兩週彈 11.6%、成品卻連 8 週不動，這個縫遲早要補——<b>現在是催 PO 最好的時候</b>。</div>
-  <div class="warn"><b>圖二：QLC 只便宜 8.6%。</b> 每 TB 差 US$20。可靠度、寫入壽命差那麼多，價格卻只差不到一成——代表 <b>QLC 的賣點不能靠單價，要靠容量密度與整櫃 TCO</b>。客戶拿「QLC 應該更便宜」來殺價時，這張圖就是回答：市場報價本來就沒差多少。</div>
-  <div class="warn"><b>圖二兩條線幾乎是平的，這是真的不是壞掉。</b> CFM 的 1Tb 顆粒報價走階梯式：TLC 從 3/12 跳到 $29 後五個月沒動，QLC 只在 6 月下旬調過一次。跟圖一那條週週跳動的 512Gb TLC 現貨完全不同調性——<b>大顆粒走長約、小顆粒走現貨</b>，這兩個市場本來就不同步。</div>
-  <div class="warn"><b>合約價拿不到，這頁全是現貨／週報價。</b> TrendForce 與 DRAMeXchange 的 NAND 合約價都在付費會員牆後（免費頁只顯示「更新於 2026-07-31」）。dramx.com 有免費合約價但只有 MLC（報價日 2026-06-30），跟企業級 TLC／QLC 無關。</div>
-  <div class="warn"><b>同樣是 TLC，兩張圖的數字對不起來，這是密度溢價。</b> 圖一的 512Gb TLC 換算 US$338/TB，圖二的 1Tb TLC 只有 US$232/TB，小顆粒貴 46%。小顆粒走現貨市場、大顆粒走長約，引用數字時要講清楚是哪一種。</div>
+  <h2>怎麼讀這兩張圖</h2>
+  <div class="warn"><b>圖一的價差是重點。</b> 顆粒每 TB US$360、成品 US$230，顆粒高於成品 US$130。顆粒漲得比成品快，代表成品報價遲早要補漲——<b>客戶手上的舊報價單正在變便宜，這是催 PO 的時機</b>。反過來如果成品拉開，代表通路有議價空間，你的報價會被壓。</div>
+  <div class="warn"><b>圖二：QLC 只便宜 8.6%。</b> 每 TB 差 US$20。可靠度與寫入壽命差那麼多、價格卻只差不到一成，代表 <b>QLC 的賣點不能靠單價，要靠容量密度與整櫃 TCO</b>。客戶拿「QLC 應該更便宜」殺價時，這張圖就是回答。</div>
+  <div class="warn"><b>TrendForce 那條是虛線，因為它是手動的。</b> TrendForce 的 RSS 與文章列表長期停更（實測停在 2026-07-01），沒辦法可靠地自動找到每週那篇週報的網址，所以這條線的數字要人工補。超過 14 天沒更新時頁首會出現提醒、也會推 LINE 給你。CFM 那三條完全自動。</div>
+  <div class="warn"><b>兩家對同一個 512Gb TLC 的報價不一樣，這正常。</b> CFM 走階梯式報價（一個價位撐好幾週），TrendForce 週週跳。方法論不同，看的是同一個方向而不是同一個數字。引用給客戶時要講清楚出處。</div>
+  <div class="warn"><b>合約價仍拿不到。</b> TrendForce 與 DRAMeXchange 的 NAND 合約價都在付費會員牆後。dramx.com 有免費合約價但只有 MLC，跟企業級 TLC／QLC 無關。這頁全部是現貨／週報價。</div>
 </section>
 
 <section>
   <h2>原始數據</h2>
-  <p class="sub">每列可點回來源對帳。顆粒現貨缺 07/13、08/03（TrendForce 未發週報），圖上以虛線跨過。</p>
+  <p class="sub">每列可點回來源對帳。CFM 三張表每週三早上自動重抓。</p>
   <div class="two">
     <div>
       <div class="scroll"><table>
-        <thead><tr><th>報價週</th><th>顆粒每 TB</th><th>wafer</th><th>週變化</th><th>來源</th></tr></thead>
+        <thead><tr><th>報價日</th><th>顆粒每 TB</th><th>週變化</th><th>來源</th></tr></thead>
         <tbody>
-          <tr><td class="num">2026/06/08</td><td class="num b">US$ 330.21</td><td class="num">US$ 20.638</td><td class="mv down"><i>▼</i>0.22%</td><td><a href="https://www.trendforce.com/news/2026/06/10/insights-memory-spot-price-update-ddr5-spot-momentum-continues-as-ddr4-tightness-spills-over-to-ddr3/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/06/15</td><td class="num b">US$ 342.90</td><td class="num">US$ 21.431</td><td class="mv down"><i>▼</i>1.00%</td><td><a href="https://www.trendforce.com/news/2026/06/17/insights-memory-spot-price-update-ddr3-strengthens-while-ddr4-faces-constraints-and-spec-downgrading">TrendForce</a></td></tr>
-          <tr><td class="num">2026/06/22</td><td class="num b">US$ 321.10</td><td class="num">US$ 20.069</td><td class="mv down"><i>▼</i>1.77%</td><td><a href="https://www.trendforce.com/news/2026/06/24/insights-memory-spot-price-update-dram-buyers-resist-higher-quotes-as-mainstream-ddr4-prices-gain-0-28/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/06/29</td><td class="num b">US$ 317.79</td><td class="num">US$ 19.862</td><td class="mv down"><i>▼</i>1.03%</td><td><a href="https://www.trendforce.com/news/2026/07/01/insights-memory-spot-price-update-dram-spot-prices-see-gains-in-low-density-ddr4-and-ddr3-amid-sideways-market/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/07/06</td><td class="num b">US$ 308.69</td><td class="num">US$ 19.293</td><td class="mv down"><i>▼</i>2.87%</td><td><a href="https://www.trendforce.com/news/2026/07/08/insights-memory-spot-price-update-dram-spot-trading-remains-subdued-with-ddr3-and-4gb-ddr4-prices-edging-higher/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/07/20</td><td class="num b">US$ 302.90</td><td class="num">US$ 18.931</td><td class="mv down"><i>▼</i>1.28%</td><td><a href="https://www.trendforce.com/news/2026/07/22/insights-memory-spot-price-update-dram-spot-market-edges-higher-as-branded-ddr4-demand-supports-prices/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/07/27</td><td class="num b">US$ 308.00</td><td class="num">US$ 19.25</td><td class="mv up"><i>▲</i>1.69%</td><td><a href="https://www.trendforce.com/news/2026/07/29/insights-memory-spot-price-update-dram-spot-prices-rise-slightly-as-ddr3-ddr4-and-ddr5-inquiries-pick-up/">TrendForce</a></td></tr>
-          <tr><td class="num">2026/08/09</td><td class="num b">US$ 338.00</td><td class="num">US$ 21.125</td><td class="mv up"><i>▲</i>4.97%</td><td><a href="https://www.trendforce.com/news/2026/08/12/insights-memory-spot-price-update-dram-spot-trading-stays-subdued-as-pricing-gap-persists-ddr4-up-0-93/">TrendForce</a></td></tr>
+          <tr><td class="num">2026-08-18</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-08-11</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-08-04</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-07-28</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-07-21</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-07-14</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-07-07</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-06-30</td><td class="num b">US$ 360.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-06-23</td><td class="num b">US$ 360.00</td><td><span class="mv down"><i>▼</i>2.17%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-06-16</td><td class="num b">US$ 368.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-06-09</td><td class="num b">US$ 368.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
+          <tr><td class="num">2026-06-02</td><td class="num b">US$ 368.00</td><td>—</td><td><a href="https://www.chinaflashmarket.com/price/in/100170">CFM</a></td></tr>
         </tbody></table></div>
-      <p class="note">換算：512Gb＝64GB，1TB÷64GB＝16 顆。<br>⚠️ 06/15 原文寫「dropped 1.00%，US$21.431」但前週為 US$20.638，跌了卻變高，原文如此照登。</p>
+      <p class="note">CFM 512Gb TLC，每日三盤，此處取每週。換算 512Gb＝64GB，1TB÷64GB＝16 顆。</p>
     </div>
     <div>
       <div class="scroll"><table>
-        <thead><tr><th>報價週</th><th>成品每 TB</th><th>品項</th><th>週變化</th><th>來源</th></tr></thead>
+        <thead><tr><th>報價日</th><th>成品每 TB</th><th>週變化</th><th>來源</th></tr></thead>
         <tbody>
-          <tr><td class="num">2026/06/02</td><td class="num b">US$ 200.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/06/09</td><td class="num b">US$ 200.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/06/16</td><td class="num b">US$ 200.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/06/23</td><td class="num b">US$ 200.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/06/30</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">▲15.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/07/07</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/07/14</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/07/21</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/07/28</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/08/04</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/08/11</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
-          <tr><td class="num">2026/08/18</td><td class="num b">US$ 230.00</td><td class="num">1TB PCIe 4.0</td><td class="mv">0.00%</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-08-18</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-08-11</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-08-04</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-07-28</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-07-21</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-07-14</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-07-07</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-06-30</td><td class="num b">US$ 230.00</td><td><span class="mv up"><i>▲</i>15.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-06-23</td><td class="num b">US$ 200.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-06-16</td><td class="num b">US$ 200.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-06-09</td><td class="num b">US$ 200.00</td><td><span class="mv up"><i>▲</i>0.00%</span></td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
+          <tr><td class="num">2026-06-02</td><td class="num b">US$ 200.00</td><td>—</td><td><a href="https://www.chinaflashmarket.com/price/ews/100252">CFM</a></td></tr>
         </tbody></table></div>
-      <p class="note">CFM 每週二 11:00 (GMT+8) 更新，公開近六個月。1TB 產品，報價即每 TB。</p>
+      <p class="note">CFM OEM SSD 1TB PCIe 4.0，每週二 11:00 (GMT+8) 更新。1TB 產品，報價即每 TB。</p>
     </div>
   </div>
   <div style="margin-top:14px">
     <div class="scroll"><table>
-      <thead><tr><th>報價週</th><th>TLC 每 TB</th><th>QLC 每 TB</th><th>價差</th></tr></thead>
+      <thead><tr><th>報價日</th><th>TLC 每 TB</th><th>QLC 每 TB</th><th>價差</th></tr></thead>
       <tbody>
-          <tr><td class="num">2026/06/02</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
-          <tr><td class="num">2026/06/09</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
-          <tr><td class="num">2026/06/16</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
-          <tr><td class="num">2026/06/23</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
-          <tr><td class="num">2026/06/30</td><td class="num b">US$ 232.00</td><td class="num">—</td><td class="num">—</td></tr>
-          <tr><td class="num">2026/07/07</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/07/14</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/07/21</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/07/28</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/08/04</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/08/11</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
-          <tr><td class="num">2026/08/18</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-08-18</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-08-11</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-08-04</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-07-28</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-07-21</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-07-14</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-07-07</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-06-30</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-06-23</td><td class="num b">US$ 232.00</td><td class="num">US$ 212.00</td><td class="num">−US$ 20.00</td></tr>
+          <tr><td class="num">2026-06-16</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
+          <tr><td class="num">2026-06-09</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
+          <tr><td class="num">2026-06-02</td><td class="num b">US$ 232.00</td><td class="num">US$ 216.00</td><td class="num">−US$ 16.00</td></tr>
       </tbody></table></div>
-    <p class="note">1Tb＝128GB，1TB÷128GB＝8 顆。來源：CFM <a href="https://www.chinaflashmarket.com/price/in/100242">1Tb TLC</a>、<a href="https://www.chinaflashmarket.com/price/in/100257">1Tb QLC</a>，每日三盤，此處取每週二。6/30 當週 QLC 無確認報價，故留空。</p>
+    <p class="note">1Tb＝128GB，1TB÷128GB＝8 顆。來源：CFM <a href="https://www.chinaflashmarket.com/price/in/100242">1Tb TLC</a>、<a href="https://www.chinaflashmarket.com/price/in/100257">1Tb QLC</a>。</p>
+  </div>
+  <div style="margin-top:14px">
+    <div class="scroll"><table>
+      <thead><tr><th>報價週</th><th>每 TB</th><th>wafer</th><th>週變化</th><th>來源</th></tr></thead>
+      <tbody>
+          <tr><td class="num">2026-08-09</td><td class="num b">US$ 338.00</td><td class="num">US$ 21.125</td><td class="mv up"><i>▲</i>4.97%</td><td><a href="https://www.trendforce.com/news/2026/08/12/insights-memory-spot-price-update-dram-spot-trading-stays-subdued-as-pricing-gap-persists-ddr4-up-0-93/">原文</a></td></tr>
+          <tr><td class="num">2026-07-27</td><td class="num b">US$ 308.00</td><td class="num">US$ 19.25</td><td class="mv up"><i>▲</i>1.69%</td><td><a href="https://www.trendforce.com/news/2026/07/29/insights-memory-spot-price-update-dram-spot-prices-rise-slightly-as-ddr3-ddr4-and-ddr5-inquiries-pick-up/">原文</a></td></tr>
+          <tr><td class="num">2026-07-20</td><td class="num b">US$ 302.90</td><td class="num">US$ 18.931</td><td class="mv down"><i>▼</i>1.28%</td><td><a href="https://www.trendforce.com/news/2026/07/22/insights-memory-spot-price-update-dram-spot-market-edges-higher-as-branded-ddr4-demand-supports-prices/">原文</a></td></tr>
+          <tr><td class="num">2026-07-06</td><td class="num b">US$ 308.69</td><td class="num">US$ 19.293</td><td class="mv down"><i>▼</i>2.87%</td><td><a href="https://www.trendforce.com/news/2026/07/08/insights-memory-spot-price-update-dram-spot-trading-remains-subdued-with-ddr3-and-4gb-ddr4-prices-edging-higher/">原文</a></td></tr>
+          <tr><td class="num">2026-06-29</td><td class="num b">US$ 317.79</td><td class="num">US$ 19.862</td><td class="mv down"><i>▼</i>1.03%</td><td><a href="https://www.trendforce.com/news/2026/07/01/insights-memory-spot-price-update-dram-spot-prices-see-gains-in-low-density-ddr4-and-ddr3-amid-sideways-market/">原文</a></td></tr>
+          <tr><td class="num">2026-06-22</td><td class="num b">US$ 321.10</td><td class="num">US$ 20.069</td><td class="mv down"><i>▼</i>1.77%</td><td><a href="https://www.trendforce.com/news/2026/06/24/insights-memory-spot-price-update-dram-buyers-resist-higher-quotes-as-mainstream-ddr4-prices-gain-0-28/">原文</a></td></tr>
+          <tr><td class="num">2026-06-15</td><td class="num b">US$ 342.90</td><td class="num">US$ 21.431</td><td class="mv down"><i>▼</i>1.00%</td><td><a href="https://www.trendforce.com/news/2026/06/17/insights-memory-spot-price-update-ddr3-strengthens-while-ddr4-faces-constraints-and-spec-downgrading">原文</a></td></tr>
+          <tr><td class="num">2026-06-08</td><td class="num b">US$ 330.21</td><td class="num">US$ 20.638</td><td class="mv down"><i>▼</i>0.22%</td><td><a href="https://www.trendforce.com/news/2026/06/10/insights-memory-spot-price-update-ddr5-spot-momentum-continues-as-ddr4-tightness-spills-over-to-ddr3/">原文</a></td></tr>
+      </tbody></table></div>
+    <p class="note">TrendForce 週報，人工核對原文。⚠️ 06/15 原文寫「dropped 1.00%，US$21.431」但前週為 US$20.638，跌了卻變高，原文如此照登。</p>
   </div>
 </section>
 </div>
@@ -323,7 +369,7 @@ border-radius:8px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
         var r=p.getBoundingClientRect(),b=box.getBoundingClientRect(),c=p.dataset.c,ch='';
         if(c&&parseFloat(c)!==0){var neg=c.charAt(0)==='-';
           ch=' <span class="mv '+(neg?'down':'up')+'">'+(neg?'▼':'▲')+Math.abs(parseFloat(c)).toFixed(2)+'%</span>';}
-        tip.innerHTML='<div class="r">'+p.dataset.s+'</div><div class="r">2026/'+p.dataset.w.replace('-','/')+
+        tip.innerHTML='<div class="r">'+p.dataset.s+'</div><div class="r">'+p.dataset.w+
           '</div><div><b>US$ '+p.dataset.v+'</b> / TB'+ch+'</div><div class="r">'+p.dataset.x+'</div>';
         tip.style.opacity=1;
         var tw=tip.offsetWidth,x=r.left-b.left+r.width/2-tw/2;
