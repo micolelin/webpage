@@ -1,0 +1,25 @@
+<title>webpage</title>
+<style>
+:root{color-scheme:light;--surface:#fcfcfb;--card:#fff;--line:#e4e4e0;--ink:#0b0b0b;--ink-3:#7d7c77;--accent:#2a78d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--surface:#1a1a19;--card:#232322;--line:#35352f;--ink:#fff;--ink-3:#93928a;--accent:#3987e5}}
+:root[data-theme="dark"]{color-scheme:dark;--surface:#1a1a19;--card:#232322;--line:#35352f;--ink:#fff;--ink-3:#93928a;--accent:#3987e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:ui-sans-serif,-apple-system,"Helvetica Neue","PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:56px 20px}
+h1{font-size:22px;font-weight:650;margin:0 0 6px}
+p.sub{color:var(--ink-3);font-size:13.5px;margin:0 0 28px}
+a.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;
+padding:16px 18px;text-decoration:none;color:inherit;margin-bottom:10px}
+a.item:hover{border-color:var(--accent)}
+a.item .t{font-weight:640;font-size:16px;color:var(--accent)}
+a.item .d{font-size:13px;color:var(--ink-3);margin-top:3px}
+</style>
+<div class="wrap">
+  <h1>webpage</h1>
+  <p class="sub">內部工作用網頁集合</p>
+  <a class="item" href="./essd/">
+    <div class="t">eSSD 顆粒與成品價差</div>
+    <div class="d">NAND 顆粒 vs OEM 成品、TLC vs QLC 每 TB 價格，資料取自 TrendForce 與 CFM 闪存市场公開報價</div>
+  </a>
+</div>
