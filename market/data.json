@@ -1,0 +1,846 @@
+{
+ "updated": "2026-12-08T15:17+08:00",
+ "seen_links": [
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUXUtWHIzTERGUnA1OXE5dGM2SV9fV3BPcXVGaVNRN0liUnNkMVdOdy1RdGI4RnpDU3hrNGdyS0VzN25yVENsR01ESWI2UVZKY0hkNUNiclRBU1ZjaXAxNTdpdkVfNjRvMkdGb0xCNnhIM1F2aEhCR1JPZTNDNTBuYnVTdWtERG5OMUJPVnA1VzZUNjh3QUpKWF85VW1hX2FaY1JmTzljXzV0RUJxWndOclExbFZrVXBiSmtabzh6Ml8wUGRYbnlyaXdVNUZaM2M0ZWpyYmVUb0NsUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xSS1xWGNuX1U0WFIybXFXNHRtaXl6SHZ4MXpSMk1ac1dxMmFHeWpubGxGcXc3WjUydTRwOUFwNUJnYWJaaUdkcFlqRQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEREwwX3N4andqYm1WM0l1Y21fN0gzX09IdjB2Sl9aWlRSbXRUMWVTZlRyYXBZQjY1bWxZTEwtWXoyYzhsSWUybVM5SQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTODlWUTRXUzRHZEhkV0puY19sNVhhc0tURElqbGJGekd0aHpXQVYyZ25nemtpbFhCNDdtMFJpRWtKTUw5b24xOXR0UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QSE1QTE9pczhza3kwa1JuOUlaQVpZb21LVW9aZ2hhX1BGeHZKTzB5NXA1OHVYSEloejZDQ0IyUnNXWEdLcjhEblNnNV9jUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TVTBqVEVOM1NnUUlHR19xQ3dxU0x3WXI2elEyQjBiX2RmZVZPbWdqMnY1LVJPVmY5OUFROEhZSnotNEY1YnAzMTUtUFlZUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYNk5BVXZTQ0ZCUmZxR3RmMElpTmdyT0drNHh1N3A0eXRtTWtFYXRYaENReHNCSUZwS0oyTkM2ZXNnNm5ZS2ZlRjBVdmplMjhpbTF6QTBfY3ZrUjAwVmk0LTZudw?oc=5",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CeHUwLV80UWE4RTg5ZFRjbkN3Zm1JcDJnbkRGMF9oM09pRFk2dEtKQkF6R09JMENiREJPQTBValFXek4zQUZhSlZKeU81R3pLblZ5cVZwcGhtMHM4MzRuUFJBZzNONWkzYjlaUlJQWTY?oc=5",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xaFhLdDFEcUlkUlJYMWVldG85bC1pSjhiOGYtRFVfSmFQRDQ2c1JxQUFjZ0lVTDF4eTJ5UFQ3Y1F0VlBLMkVwd1cwYXJKWkF3NHVRTnlWblNWV3VITkdCVzJpY2lxMWY0M29xQ201dEQ3UU13?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUHhTbDY3c1dWOFZveEo5WGJTdnBqRDN4RS1tVVZralRJaDhBOGdkRU5fQTlUOEhnWHR1UW1yWWJqUkl6dlhXMmdGeFZkanl2VmtfM2FRc21jSlZUbi1vWE1ZQ3lZTzlMc0FxZ29CdDhGOVBING1OUGs1c1Q?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFZYeXJ5WlVMd2tsRFIxLXpmLTVFbDJFVUEwdElzTmVEN2Zrc2ZESnFoY0lCQkV1QVNwcHlZNnZZODk0R0xoRFRLVXJEdE1mcE1nM3BpaEJmdG5sTTdldlpkT19lWndHTmRncEhRazRfVjlydVQ2N1FwMmlqWjhVc3pnOFQ3M0RWSlFoUDdsRmNERzZKLUVScXFnR1dQWTJrcTZuUjBxNnFTdmpZVlVpQ0VSb2FVdTd4Tk0xdE5MOVVidw?oc=5",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnVXQ1ctb1pwblJrdmJYbjVOaFJndzA3elYzVk1ScndZRVk3T0pVaVdXUTFILXlnVnhGOWlnRnY5dy1ldDVxQU9lc3lULVVtU1lHTnA0QkZVU05ITVpKOVFpTDFBMzdHeVpFUHF4a3dQaFpad3JaQnIyNEtBY25qZDZ5Ungxcy1FZS1xbzFLdF9sWWZQZkRWanN1Zk9TN19WWjZLdzZDS0Z3UEdWZlhwMXc0SEdILUhmSmR3U0FleWdYRXYyVkRvdmNYVQ?oc=5",
+  "https://news.solidigm.com/en-WW/274131-from-die-to-drive-solidigm-leaders-on-floating-gate-nand-technology/"
+ ],
+ "tf_items": [
+  {
+   "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261130-13330.html",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Global NEV Sales Rise 7.6% YoY in 3Q26 as BEV and PHEV Market Trends Diverge, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261126-13324.html",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Cuts to Chinese CSP Demand Weigh on Price Outlook, Slowing Memory Industry Revenue Growth in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "AI Demand Squeezes Glass Fiber Cloth Supply and Drives Up PCB Prices, Raising COB/SMD LED Display Costs by 2% QoQ in 4Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261124-13318.html",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "NAND Flash Prices Set to Decline in 2027 as Chinese CSP Order Cuts Outweigh North American Demand Growth, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "Global OLED Monitor Shipments Double YoY in 3Q26 as Rankings Shift Dramatically Among Top Five Brands, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261118-13311.html",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "SpaceX’s Adoption of Qualcomm 5G Chipsets Could Significantly Reduce the Cost of Deploying Tens of Thousands of Base Stations, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261117-13309.html",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Global TV Shipments Decline 3.6% YoY in 3Q26 as Brands Target Premium Mini LED and RGB Mini LED Markets, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261116-13306.html",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Mounting Finished-Goods Inventories Prompt Some PC OEMs to Adjust Memory Procurement Plans for 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+   "date": "2026-11-11"
+  },
+  {
+   "title": "Penguin Solutions to Sell Cree LED to Private Equity Firm, Bringing Renewed Attention to the Lighting LED Supply Chain, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261109-13300.html",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Persistently High DRAM Prices Drive Adoption of Reballed Memory, with Smartphone Penetration Expected to Reach 7–9% in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261106-13297.html",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "Marvell’s Acquisition of Lumentum to Unite Optical and Electronic Capabilities, Potentially Challenging Broadcom’s Market Leadership, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261103-13294.html",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "AI Networking and Interconnect Market Projected to Reach US$279.8 Billion in 2027, with Scale-Up Share Rising to 24%, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261102-13291.html",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "New MacBook Pro Enters Market; Global OLED Notebook Shipments Forecast to Grow Over 40% YoY in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261029-13287.html",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "AI Inference Drives CPU and DDR5 Demand, with High-Capacitance MLCC Shortages Expected to Persist Through 1H27, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261029-13284.html",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "iPhone Duo Launch Sparks Strong Demand, but Fold-Area Structural Reliability and Hardware–Software Integration Remain Challenges, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261028-13282.html",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Server CPU Shipments Projected to Grow Over 40% YoY in 2027, with Arm-Based Products Continuing to Gain Market Share, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+   "date": "2026-10-22"
+  },
+  {
+   "title": "Optical Fiber Spot Prices Surge Severalfold in 2026, with Data Center-Driven Supply Shortages Expected to Persist Through 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261019-13275.html",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "Meta and Chinese Brands Drive Doubling of AR Glasses Shipments, 2026 Forecast Expected to Reach 1.31 Million Units, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261015-13273.html",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "CSP CapEx Projected to Exceed US$1.5 Trillion in 2027, with AI Server Revenue Growing Over 90% YoY on Higher Shipments and Prices, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261014-13269.html",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "Integrated Optical-Electrical Testing Platforms Become Key to CPO Mass Production, Reshaping the Test Equipment Supply Chain, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261013-13267.html",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "Rising Costs Threaten Notebook Demand in 2027, Raising Risks of Shipment Declines and Price Increases, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261008-13264.html",
+   "date": "2026-10-08"
+  },
+  {
+   "title": "Six Leading Suppliers Bet on VCSEL NPO; VCSEL Demand Projected to Reach 650 Million Units by 2031, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261008-13260.html",
+   "date": "2026-10-08"
+  },
+  {
+   "title": "AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "date": "2026-09-30"
+  },
+  {
+   "title": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "Japanese and Korean MLCC Makers Cut Consumer Supply to Focus on AI, Chinese Suppliers Enter Global Brand Qualification, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260924-13252.html",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "DRAM Module Revenue Surges 59% YoY in 2025 as Crowding-Out Effect Constrains Chip Supply and Drives Prices Higher, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260922-13249.html",
+   "date": "2026-09-22"
+  },
+  {
+   "title": "Rising Costs and Weakening Demand Push Large-Generation Panel Fab Utilization Down to 79.6% in October, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260921-13247.html",
+   "date": "2026-09-21"
+  },
+  {
+   "title": "Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260921-13246.html",
+   "date": "2026-09-21"
+  },
+  {
+   "title": "AI Chip Packaging Pushes Beyond Reticle Limits, with CoWoS-L Set to Remain the Mainstream Advanced Packaging Solution Through 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260918-13241.html",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "Global Power Demand Capacity for Data Centers Expected to Rise 31% YoY in 2026; Grid Supply Gap to Widen in 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260916-13237.html",
+   "date": "2026-09-16"
+  },
+  {
+   "title": "NOR Flash Price Trends Diverge in 2H26, with High-Capacity Products Poised for 90–110% Increases, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260914-13235.html",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Top 10 Global Fabless IC Design Houses Post 73% YoY Revenue Growth in 2Q26; AMD Breaks into Top Three, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260911-13231.html",
+   "date": "2026-09-11"
+  },
+  {
+   "title": "iPhone Duo Expected to Capture Nearly 25% of Foldable Smartphone Market in 2026 as Apple’s First Foldable Drives Supply Chain Upgrades, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260910-13228.html",
+   "date": "2026-09-10"
+  },
+  {
+   "title": "Global Foundry Revenue Approaches US$53.49 Billion in 2Q26 as SMIC Narrows Market Share Gap with Samsung, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+   "date": "2026-09-09"
+  },
+  {
+   "title": "Early Purchases Lift 2026 Smartphone Production Above Expectations; Full-Year Forecast Raised to 1.07 Billion Units, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260908-13222.html",
+   "date": "2026-09-08"
+  },
+  {
+   "title": "DRAM Industry Revenue Rises 59.5% QoQ in 2Q26 as Supply Expansion Continues to Lag Demand Growth, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260907-13219.html",
+   "date": "2026-09-07"
+  },
+  {
+   "title": "Improved CPU Supply Narrows 2026 Global Notebook Shipment Decline to 9.4%, but Brands Still Face Heavy Cost Pressure, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260904-13217.html",
+   "date": "2026-09-04"
+  },
+  {
+   "title": "Memory Costs Drive Up iPhone 18 Series BOM; AI and Pricing to Shape Upgrade Demand, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260903-13213.html",
+   "date": "2026-09-03"
+  },
+  {
+   "title": "Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors’ Revenue to Nearly US$37.59 Billion in 2Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260901-13210.html",
+   "date": "2026-09-01"
+  },
+  {
+   "title": "Secondary and Repair Markets Provide Support; Global Smartphone Panel Shipments to Decline Just 2.5% in 2026, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260831-13208.html",
+   "date": "2026-08-31"
+  },
+  {
+   "title": "NVIDIA’s AI Rack Transition Accelerates; NVL72 Output Value to Exceed US$710 Billion in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260828-13204.html",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "SEMCO Leads 4Q26 OEM Price Hikes, Signaling Start of MLCC Industry Upcycle, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260827-13202.html",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "Memory Prices Soar; DRAM and NAND Flash to Account for 68% of Major CSP CapEx in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260825-13198.html",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Global NEV Sales Rise 10.4% YoY in 2Q26; Overseas Expansion Becomes Key to Chinese Automakers’ Competitiveness, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260825-13195.html",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Global TV Shipments Rise 1.3% YoY in 1H26 as Brand Polarization Intensifies and RGB Mini LED Commercialization Advances, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260821-13193.html",
+   "date": "2026-08-21"
+  },
+  {
+   "title": "China’s Humanoid Robot Market to Reach CNY 15 Billion in 2026 as Commercial Validation Begins, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260819-13189.html",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "Combined Revenue of Top Five NAND Flash Brands Rises 77% QoQ in 2Q26; Micron Moves Up to Third Place, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260818-13186.html",
+   "date": "2026-08-18"
+  },
+  {
+   "title": "Liquid Cooling Becomes Standard for High-End AI Infrastructure, with Penetration Expected to Reach 53% in 2026, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260817-13183.html",
+   "date": "2026-08-17"
+  },
+  {
+   "title": "Global OLED Monitor Shipments Grew 26.1% QoQ in 2Q26; ASUS Extended Its Lead Over Samsung While MSI Closed the Gap, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260813-13181.html",
+   "date": "2026-08-13"
+  },
+  {
+   "title": "ASSBs Enter Engineering Validation Phase as Japanese, Korean, and Chinese Suppliers Accelerating Auto Testing and Broaden beyond Auto to New Frontiers, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260812-13178.html",
+   "date": "2026-08-12"
+  },
+  {
+   "title": "Starlink V3 Deployment to Drive Launch Demand, Global Satellite Launch Market Expected to Reach US$40.4 Billion by 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260811-13175.html",
+   "date": "2026-08-11"
+  },
+  {
+   "title": "iPhone 18 Pro BOM Cost Expected to Surge Nearly 40%, Leaving Apple to Sacrifice Margins to Sustain Shipments, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260810-13172.html",
+   "date": "2026-08-10"
+  },
+  {
+   "title": "China Accounts for 56% of Global Optical Module Manufacturing; Short-Term Supply Chain Decoupling Unlikely Under Potential U.S. Restrictions, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260805-13169.html",
+   "date": "2026-08-05"
+  },
+  {
+   "title": "DRAM Supply to Remain Tight in 2027, Prompting NVIDIA to Lower HBM Configurations for Rubin Ultra, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260804-13166.html",
+   "date": "2026-08-04"
+  },
+  {
+   "title": "Capacity Rationalization by Taiwan’s Two Panel Giants to Reshape TV, Monitor, and Notebook Panel Supply by 2028, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260803-13163.html",
+   "date": "2026-08-03"
+  },
+  {
+   "title": "AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260803-13161.html",
+   "date": "2026-08-03"
+  },
+  {
+   "title": "Diverging Memory Market Outlook in 2027 as DRAM Supply Remains Tight While NAND Flash Supply Conditions Ease, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260730-13158.html",
+   "date": "2026-07-30"
+  },
+  {
+   "title": "AI Demand Pushes Japanese and Korean MLCC Suppliers to Record Monthly Shipments; Consumer-Grade Order Spillovers Continue to Surge, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260728-13155.html",
+   "date": "2026-07-28"
+  },
+  {
+   "title": "NVIDIA and Broadcom Begin Volume Ramp of CPO Switches, with Optical Engine Yield and Advanced Packaging Capacity Emerging as Key Expansion Bottlenecks, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260727-13151.html",
+   "date": "2026-07-27"
+  },
+  {
+   "title": "NAND Flash Supply Growth to Outpace Demand in 2027, Easing Supply Constraints in 2H27, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260721-13148.html",
+   "date": "2026-07-21"
+  },
+  {
+   "title": "Rising Demand for Caregiving and Emotional Support to Drive Humanoid Companion Robot Market to US$1.1 Billion by 2030, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260715-13145.html",
+   "date": "2026-07-15"
+  },
+  {
+   "title": "Niche Demand and MLC Migration to Drive SLC NAND Prices up 120–170% in 2H26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260713-13142.html",
+   "date": "2026-07-13"
+  },
+  {
+   "title": "Long-Term Agreements Cap Price Increases; Server DRAM Contract Prices Expected to Rise 13-18% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260709-13140.html",
+   "date": "2026-07-09"
+  },
+  {
+   "title": "AI Demand for High-End MLCCs Drives Japan and Korea Suppliers’ Book-to-Bill Ratios to Post-Pandemic Highs, Raising Shortage Risks in 2H26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260706-13136.html",
+   "date": "2026-07-06"
+  },
+  {
+   "title": "AI Server Demand Continues to Support Memory Prices in 3Q26, but Gains Moderate as Consumer Demand Weakens and High Base Effects Take Hold, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+   "date": "2026-07-03"
+  },
+  {
+   "title": "Apple’s Across-the-Board Price Increases Add Uncertainty to Consumer Demand; Global Notebook Shipments Forecast to Decline 13.6% in 2026, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260701-13130.html",
+   "date": "2026-07-01"
+  },
+  {
+   "title": "AI Component Capacity Squeeze and Foundry Output Cuts to Extend Mature-Node Price Increases in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260630-13127.html",
+   "date": "2026-06-30"
+  },
+  {
+   "title": "Apple to Adopt Next-Generation Display Color Standard, Accelerating the Transformation of OLED Emissive Material Systems, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260629-13124.html",
+   "date": "2026-06-29"
+  },
+  {
+   "title": "NVIDIA’s 800V Power Rack to Debut as an Optional Configuration for Vera Rubin, with Broader Adoption Expected in the Rubin Ultra Generation, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260625-13121.html",
+   "date": "2026-06-25"
+  },
+  {
+   "title": "Japan Accelerates Development of ASSBs and Supply Chain Buildout, with Government Subsidies Reaching $660 Million, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260624-13119.html",
+   "date": "2026-06-24"
+  },
+  {
+   "title": "Global EV Traction Inverter Installations Remain Resilient in 1Q26 Despite Seasonal Slowdown; High-Voltage Architectures Emerge as Key Growth Driver, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260623-13116.html",
+   "date": "2026-06-23"
+  },
+  {
+   "title": "Consumer DRAM Shortages Extend to DDR2 Products with Contract Prices Expected to Continue Rising in 3Q26",
+   "link": "https://www.trendforce.com/presscenter/news/20260622-13112.html",
+   "date": "2026-06-22"
+  },
+  {
+   "title": "TCL CSOT’s IJP OLED to Enter Branded Monitor and Notebook Products in 2H26, Challenging Korean Dominance, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260618-13110.html",
+   "date": "2026-06-18"
+  },
+  {
+   "title": "TSMC Accelerates CoPoS Development; Taiwan Panel Makers and Local Materials and Equipment Suppliers Leverage FOPLP for Glass Core Substrate Opportunity, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260617-13107.html",
+   "date": "2026-06-17"
+  },
+  {
+   "title": "CSP In-House ASIC Boom Drives MLCC Specification Concentration; Structural Shortages of High-End Specialty MLCCs May Emerge in 2H26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260617-13105.html",
+   "date": "2026-06-17"
+  },
+  {
+   "title": "Contract Prices Surged More Than 100% in 1H26; Structural Shortages to Keep NOR Flash and SLC NAND Prices Rising in 2H26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260616-13102.html",
+   "date": "2026-06-16"
+  },
+  {
+   "title": "Optical Interconnects Become Critical to AI Factory Expansion; CPO/NPO Market Expected to Exceed US$39 Billion by 2030, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260615-13098.html",
+   "date": "2026-06-15"
+  },
+  {
+   "title": "Strong AI Demand and Early Consumer Electronics Inventory Build Drive Top 10 Foundries to 3.7% QoQ Revenue Growth in 1Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260612-13095.html",
+   "date": "2026-06-12"
+  },
+  {
+   "title": "AI Agent Boom Triggers Enterprise SSD Supply Crunch; Top Five Enterprise SSD Brands Post Record US$18.46 Billion Revenue in 1Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260611-13092.html",
+   "date": "2026-06-11"
+  },
+  {
+   "title": "NVIDIA Cuts Vera CPU Memory Configuration, Highlighting Persistent LPDRAM Supply Constraints and Rising Long-Term Demand, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260610-13090.html",
+   "date": "2026-06-10"
+  },
+  {
+   "title": "Global Smartphone Production Fell 1.7% YoY in 1Q26; Memory Cost Pressures Expected to Drive a Sharper Decline in 2Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260609-13087.html",
+   "date": "2026-06-09"
+  },
+  {
+   "title": "SpaceX IPO Momentum to Drive Global Satellite Industry Output Value to $447 Billion by 2027, as Taiwanese Firms Target Satellite Communications and AI Space Computing Opportunities, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260608-13084.html",
+   "date": "2026-06-08"
+  },
+  {
+   "title": "NVIDIA Joins the Windows on Arm Ecosystem, Driving Arm-Based AI Notebook Penetration to 34.2% by 2029, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260604-13081.html",
+   "date": "2026-06-04"
+  },
+  {
+   "title": "AI Data Center Expansion to Drive Combined Monthly Capacity of EML and CW-DFB LDs to 50.7 Million Units in 2026, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260603-13077.html",
+   "date": "2026-06-03"
+  },
+  {
+   "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+   "date": "2026-06-02"
+  },
+  {
+   "title": "Rapid Contract Price Surge Drives 1Q26 DRAM Industry Up 81% QoQ, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260601-13070.html",
+   "date": "2026-06-01"
+  },
+  {
+   "title": "Agentic AI Drives Structural Expansion in Memory Demand, Global Memory Market Projected to Reach US$1.28 Trillion by 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260529-13068.html",
+   "date": "2026-05-29"
+  },
+  {
+   "title": "Global NEV Sales Fell by 2% YoY for 1Q26 as Tesla Reclaimed BEV Sales Lead, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260527-13065.html",
+   "date": "2026-05-27"
+  },
+  {
+   "title": "Micron’s Fab 6 Starts LPDDR4 and DDR4 Production, but DDR4 Shortage Is Expected to Persist, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260526-13061.html",
+   "date": "2026-05-26"
+  },
+  {
+   "title": "Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes",
+   "link": "https://www.trendforce.com/presscenter/news/20260525-13058.html",
+   "date": "2026-05-25"
+  },
+  {
+   "title": "Global TV Shipments Hit a Post-Pandemic High for the Same Period in 1Q26 as Memory Price Hikes Led to Early Pull-In of Orders, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260521-13055.html",
+   "date": "2026-05-21"
+  },
+  {
+   "title": "Aggressive Procurement of NVIDIA GB and Rubin Racks by North American CSPs Will Drive a 1.2x Surge in AI Inference Computing Power in 2026, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260520-13053.html",
+   "date": "2026-05-20"
+  },
+  {
+   "title": "Global OLED Monitor Shipments Rose by 78% YoY for 1Q26, Bolstered by the Release of QD-OLED Panel Supply, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260519-13050.html",
+   "date": "2026-05-19"
+  },
+  {
+   "title": "MLCC Prices Are Expected to Rebound Due to Rising Demand from High-End Applications and Increased Channel Stocking Activities for Consumer-Grade Components, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260518-13046.html",
+   "date": "2026-05-18"
+  }
+ ],
+ "tf_checked": [
+  "https://www.trendforce.com/presscenter/news/20260521-13055.html",
+  "https://www.trendforce.com/presscenter/news/20260525-13058.html",
+  "https://www.trendforce.com/presscenter/news/20260601-13070.html",
+  "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+  "https://www.trendforce.com/presscenter/news/20260611-13092.html",
+  "https://www.trendforce.com/presscenter/news/20260616-13102.html",
+  "https://www.trendforce.com/presscenter/news/20260622-13112.html",
+  "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+  "https://www.trendforce.com/presscenter/news/20260709-13140.html",
+  "https://www.trendforce.com/presscenter/news/20260713-13142.html",
+  "https://www.trendforce.com/presscenter/news/20260721-13148.html",
+  "https://www.trendforce.com/presscenter/news/20260730-13158.html",
+  "https://www.trendforce.com/presscenter/news/20260818-13186.html",
+  "https://www.trendforce.com/presscenter/news/20260825-13198.html",
+  "https://www.trendforce.com/presscenter/news/20260901-13210.html",
+  "https://www.trendforce.com/presscenter/news/20260914-13235.html",
+  "https://www.trendforce.com/presscenter/news/20260921-13246.html",
+  "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+  "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+  "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+  "https://www.trendforce.com/presscenter/news/20261130-13330.html",
+  "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+  "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+ ],
+ "tf_price": [
+  {
+   "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+   "date": "2026-12-07",
+   "sents": [
+    "Coupled with aggressive restocking activities in the Chinese market at the time and a nearly 20% QoQ increase in contract prices, the combined revenue of the global top five enterprise SSD brands (suppliers) reached US$55.69 billion, representing a 48.2% QoQ increase.",
+    "Consequently, the upward momentum of enterprise SSD shipments and price trends will be constrained, leading to a noticeable slowdown in industry revenue growth."
+   ]
+  },
+  {
+   "title": "NAND Flash Prices Set to Decline in 2027 as Chinese CSP Order Cuts Outweigh North American Demand Growth, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+   "date": "2026-11-19",
+   "sents": [
+    "NAND Flash prices forecast to fall 0–5% QoQ in 1Q27, with all product categories entering a downward cycle from 2Q27 TrendForce notes that continued downward revisions to global consumer electronics shipments, along with reduced enterprise SSD orders in China, have already begun to weigh on NAND Flash contract prices in the fourth quarter of 2026."
+   ]
+  },
+  {
+   "title": "AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "date": "2026-09-30",
+   "sents": [
+    "Enterprise SSD price growth is therefore expected to accelerate in 4Q26, making it the only memory product category to see a larger increase than in the previous quarter."
+   ]
+  },
+  {
+   "title": "Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260921-13246.html",
+   "date": "2026-09-21",
+   "sents": [
+    "This has given NAND Flash suppliers greater control over capacity allocation and pricing in the enterprise segment, while further supporting continued increases in enterprise SSD prices."
+   ]
+  },
+  {
+   "title": "Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors’ Revenue to Nearly US$37.59 Billion in 2Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260901-13210.html",
+   "date": "2026-09-01",
+   "sents": [
+    "Increased shipment volumes and higher contract prices are expected to propel the combined revenue of the top five enterprise SSD brands to double quarter-over-quarter, reaching $37.59 billion in 2Q26—a staggering 103.6% increase."
+   ]
+  },
+  {
+   "title": "Memory Prices Soar; DRAM and NAND Flash to Account for 68% of Major CSP CapEx in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260825-13198.html",
+   "date": "2026-08-25",
+   "sents": [
+    "Meanwhile, a similar trend is unfolding in NAND Flash, with enterprise SSD prices rising by around 35% in 2H25 and projected to surge by a cumulative 235% in 2026."
+   ]
+  },
+  {
+   "title": "AI Server Demand Continues to Support Memory Prices in 3Q26, but Gains Moderate as Consumer Demand Weakens and High Base Effects Take Hold, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+   "date": "2026-07-03",
+   "sents": [
+    "However, shortages of internally sourced DRAM continue to constrain the supply of small-capacity, high-performance enterprise SSDs, keeping overall prices on an upward trajectory."
+   ]
+  },
+  {
+   "title": "AI Agent Boom Triggers Enterprise SSD Supply Crunch; Top Five Enterprise SSD Brands Post Record US$18.46 Billion Revenue in 1Q26, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20260611-13092.html",
+   "date": "2026-06-11",
+   "sents": [
+    "Vendors are aggressively raising prices to maximize profitability amid tight supply, driving enterprise SSD contract prices up by approximately 80% during the quarter."
+   ]
+  }
+ ],
+ "sm_prices": {
+  "HDS-TUN-KCM6XVUL3T20": [
+   [
+    "2026-12-08",
+    2849.0,
+    false
+   ]
+  ],
+  "HDS-TMN-KXG80ZN84T09": [
+   [
+    "2026-12-08",
+    1670.0,
+    false
+   ]
+  ],
+  "HDS-TEN-KXDZDRJJ7T68": [
+   [
+    "2026-12-08",
+    1680.0,
+    true
+   ]
+  ],
+  "HDS-TUN0-KCD6XLUL960G": [
+   [
+    "2026-12-08",
+    350.0,
+    false
+   ]
+  ],
+  "HDS-S3N-MZ3LO15THBLA07": [
+   [
+    "2026-12-08",
+    2642.0,
+    false
+   ]
+  ],
+  "HDS-SUN0-MZQL23T8HCLSA7": [
+   [
+    "2026-12-08",
+    3908.0,
+    true
+   ]
+  ],
+  "HDS-SUN0-MZQL2960HCJRA7": [
+   [
+    "2026-12-08",
+    1320.0,
+    true
+   ]
+  ],
+  "HDS-SMN0-MZ1L2960HCJRA7": [
+   [
+    "2026-12-08",
+    1360.0,
+    true
+   ]
+  ],
+  "HDS-SMN0-MZ1L23T8HBLAA7": [
+   [
+    "2026-12-08",
+    1667.0,
+    true
+   ]
+  ],
+  "HDS-SMN0-MZ1L21T9HCLSA7": [
+   [
+    "2026-12-08",
+    2573.0,
+    true
+   ]
+  ],
+  "HDS-MMN-MTFDKBA400TFS1BC": [
+   [
+    "2026-12-08",
+    271.0,
+    true
+   ]
+  ],
+  "HDS-MMN-MTFDKBA960TFR1BC": [
+   [
+    "2026-12-08",
+    1430.0,
+    true
+   ]
+  ],
+  "HDS-MUN-MTFDKCC15T3TGH1B": [
+   [
+    "2026-12-08",
+    3250.0,
+    false
+   ]
+  ],
+  "HDS-MUN-MTFDKCC7T6TGH1BC": [
+   [
+    "2026-12-08",
+    1834.0,
+    false
+   ]
+  ],
+  "HDS-MUN-MTFDKCB3T8TDZ1AZ": [
+   [
+    "2026-12-08",
+    790.0,
+    false
+   ]
+  ],
+  "HDS-MMN-MTFDKBG3T8TFR1BC": [
+   [
+    "2026-12-08",
+    1579.0,
+    true
+   ]
+  ],
+  "HDS-MUN-MTFDKCC960TDZ1AZ": [
+   [
+    "2026-12-08",
+    221.0,
+    true
+   ]
+  ],
+  "HDS-T3N-KCD8DPJE7T68": [
+   [
+    "2026-12-08",
+    4337.0,
+    true
+   ]
+  ],
+  "HDS-T3N-KCD8DPJE3T84": [
+   [
+    "2026-12-08",
+    2644.0,
+    false
+   ]
+  ],
+  "HDS-T3N-KCD8DPJE15T3": [
+   [
+    "2026-12-08",
+    8492.0,
+    true
+   ]
+  ],
+  "HDS-TUN0-KCD6XVUL12T8": [
+   [
+    "2026-12-08",
+    2061.0,
+    false
+   ]
+  ],
+  "HDS-WUN1-0TS2462": [
+   [
+    "2026-12-08",
+    4077.0,
+    true
+   ]
+  ],
+  "HDS-WUN1-0TS2461": [
+   [
+    "2026-12-08",
+    2093.0,
+    true
+   ]
+  ],
+  "HDS-TMN0-KXG60ZNV512G": [
+   [
+    "2026-12-08",
+    78.0,
+    true
+   ]
+  ],
+  "HDS-TMN0-KXG60ZNV256G": [
+   [
+    "2026-12-08",
+    40.0,
+    false
+   ]
+  ],
+  "HDS-TMN0-KXG60ZNV1T02": [
+   [
+    "2026-12-08",
+    104.0,
+    false
+   ]
+  ],
+  "HDS-SMN1-MZ1LB1T9HALS07": [
+   [
+    "2026-12-08",
+    426.0,
+    true
+   ]
+  ],
+  "HDS-WUN1-0TS1876": [
+   [
+    "2026-12-08",
+    645.0,
+    true
+   ]
+  ],
+  "HDS-IEN-SSDPFUKX076T1O-S": [
+   [
+    "2026-12-08",
+    4137.0,
+    true
+   ]
+  ],
+  "HDS-IEN0-SBFPFUBU153T": [
+   [
+    "2026-12-08",
+    7119.0,
+    true
+   ]
+  ]
+ },
+ "sm_index": [
+  {
+   "date": "2026-12-08",
+   "all": 538.7,
+   "g5": 558.8,
+   "g4": 530.9,
+   "n": 9,
+   "n5": 2,
+   "n4": 5
+  }
+ ],
+ "sm_watch": [
+  "HDS-T3N-KCD8DPJE7T68",
+  "HDS-T3N-KCD8DPJE15T3",
+  "HDS-MMN-MTFDKBG3T8TFR1BC",
+  "HDS-SUN0-MZQL23T8HCLSA7",
+  "HDS-IEN-SSDPFUKX076T1O-S",
+  "HDS-IEN0-SBFPFUBU153T",
+  "HDS-WUN1-0TS2461",
+  "HDS-WUN1-0TS2462"
+ ],
+ "errors": []
+}
