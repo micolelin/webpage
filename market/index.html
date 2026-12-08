@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>儲存市場雙週報（企業級）</title>
+<style>
+:root{
+  color-scheme:light;
+  --ground:#f6f6f4; --surface:#ffffff; --sunk:#f0f0ed;
+  --ink:#191919; --ink-2:#555552; --ink-3:#7c7b77;
+  --line:#e3e3df; --line-2:#cbcbc5;
+  --accent:#257de0; --new:#f2a600; --new-ink:#3d2a00; --newtint:rgba(242,166,0,.10);
+  --warn:#8a5a00; --warn-bg:#fdf4dc;
+  --s1:#257de0; --s2:#f47230; --up:#b3261e; --up-bg:#fcecea; --down:#1b7a45; --down-bg:#e7f4ec;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --ground:#121212; --surface:#191919; --sunk:#202020;
+    --ink:#efefef; --ink-2:#bdbdb8; --ink-3:#9c9c9c;
+    --line:#2d2d2b; --line-2:#44443f;
+    --accent:#338ced; --new:#d28e05; --new-ink:#1a1200; --newtint:rgba(210,142,5,.12);
+    --warn:#e5c25e; --warn-bg:#2e2716;
+    --s1:#338ced; --s2:#e76624; --up:#f08a80; --up-bg:#3a1f1c; --down:#6cc596; --down-bg:#16301f;
+  }
+}
+:root[data-theme="dark"]{
+    color-scheme:dark;
+    --ground:#121212; --surface:#191919; --sunk:#202020;
+    --ink:#efefef; --ink-2:#bdbdb8; --ink-3:#9c9c9c;
+    --line:#2d2d2b; --line-2:#44443f;
+    --accent:#338ced; --new:#d28e05; --new-ink:#1a1200; --newtint:rgba(210,142,5,.12);
+    --warn:#e5c25e; --warn-bg:#2e2716;
+    --s1:#338ced; --s2:#e76624; --up:#f08a80; --up-bg:#3a1f1c; --down:#6cc596; --down-bg:#16301f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--accent)}
+header{padding:28px 0 14px}
+.htop{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+h1{font-size:24px;font-weight:650;margin:0}
+h1 small{font-size:15px;font-weight:500;color:var(--ink-3);margin-left:6px}
+.stamp{margin-left:auto;font-size:13px;color:var(--ink-3)}
+.summary{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--new);
+  border-radius:8px;padding:12px 16px;font-size:15px}
+.summary .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--ink-3);margin-right:10px}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 4px}
+nav.toc a{font-size:13px;text-decoration:none;color:var(--ink-2);border:1px solid var(--line-2);border-radius:999px;padding:3px 11px;background:var(--surface)}
+nav.toc a:hover{border-color:var(--accent);color:var(--ink)}
+section{margin-top:34px;scroll-margin-top:12px}
+h2{font-size:18px;font-weight:650;margin:0 0 4px}
+.lead{font-size:13.5px;color:var(--ink-3);margin:0 0 14px}
+h3{font-size:14px;font-weight:650;margin:0 0 8px;color:var(--ink-2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.muted{color:var(--ink-3);font-size:12.5px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile .lab{font-size:12.5px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.tile .big{font-size:28px;font-weight:650;line-height:1.2;margin-top:4px}
+.tile .big small{font-size:14px;font-weight:500;color:var(--ink-3)}
+.tile .sub{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:baseline}
+.sw.s1{background:var(--s1)} .sw.s2{background:var(--s2)}
+.delta{font-size:12.5px;font-weight:650;padding:1px 7px;border-radius:4px;display:inline-block}
+.delta.up{color:var(--up);background:var(--up-bg)}
+.delta.down{color:var(--down);background:var(--down-bg)}
+.delta.flat{color:var(--ink-3);background:var(--sunk)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2);margin-bottom:6px;align-items:center}
+.legend .sw{margin-right:6px}
+svg{display:block;width:100%;height:auto}
+.grid{stroke:var(--line);stroke-width:1}
+.axis{font-size:11px;fill:var(--ink-3)}
+.ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.ln.s1{stroke:var(--s1)} .ln.s2{stroke:var(--s2)}
+.dot{stroke:var(--surface);stroke-width:2}
+.dot.s1{fill:var(--s1)} .dot.s2{fill:var(--s2)}
+.endlab{font-size:12px;font-weight:650;fill:var(--ink)}
+.card.tbl{padding:4px 8px;overflow-x:auto}
+td.r,th.r{text-align:right}
+.warnbox{background:var(--warn-bg);color:var(--warn);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13.5px}
+.warnbox ul{margin:4px 0 0;padding-left:18px}
+.warnbox a{color:var(--warn)}
+#quote h3{margin:20px 0 8px}
+
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:8px}
+.quote.isnew{border-left:4px solid var(--new)}
+.qh{display:grid;grid-template-columns:92px 1fr;gap:0 8px;align-items:baseline;font-weight:600;font-size:14px}
+blockquote{margin:8px 0 0 100px;padding:2px 0 2px 12px;border-left:2px solid var(--line-2);color:var(--ink-2);font-size:13.5px;font-style:italic}
+.country{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.country>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 16px;margin:0;color:var(--ink);cursor:pointer}
+.country>summary::-webkit-details-marker{display:none}
+.country>summary::before{content:"▸";color:var(--ink-3);font-size:12px;transition:transform .15s}
+.country[open]>summary::before{transform:rotate(90deg)}
+.cn{font-weight:650;font-size:15px;min-width:36px}
+.vendors{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 18px;padding:0 16px 10px;border-top:1px solid var(--line)}
+.vendor h4{font-size:13.5px;margin:12px 0 4px}
+.vendor ul,ul.plain{list-style:none;margin:0;padding:0}
+.vendor li,ul.plain li{padding:6px 0 6px 8px;border-bottom:1px dashed var(--line);font-size:13.5px;display:grid;grid-template-columns:44px 1fr;gap:0 8px;align-items:baseline}
+ul.plain li{grid-template-columns:76px 1fr}
+.vendor li:last-child,ul.plain li:last-child{border-bottom:0}
+.vendor li.none,.vendor li.err{display:block;color:var(--ink-3)}
+.vendor li.err{color:var(--warn)}
+li.isnew{background:linear-gradient(90deg,var(--newtint),transparent 70%)}
+.d{font-size:12px;color:var(--ink-3);font-weight:400}
+.newpill{display:inline-block;background:var(--new);color:var(--new-ink);font-size:10.5px;font-weight:750;letter-spacing:.06em;padding:0 6px;border-radius:3px;margin-left:4px;vertical-align:1px;font-style:normal}
+.bigsrc{font-size:16px;font-weight:600;line-height:1.5}
+.sub{font-size:12.5px;color:var(--ink-3);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.empty{color:var(--ink-3);font-size:13.5px;margin:4px 0}
+.foot{font-size:12.5px;color:var(--ink-3);margin:8px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--ink-3);font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+.warnrow td{color:var(--warn);background:var(--warn-bg);font-weight:500}
+footer{margin-top:40px;font-size:12.5px;color:var(--ink-3);line-height:1.9}
+@media (max-width:760px){.two,.tiles{grid-template-columns:1fr} .stamp{margin-left:0}
+  .qh{grid-template-columns:1fr} blockquote{margin-left:0}}
+</style></head>
+<body><div class="wrap">
+<header>
+  <div class="htop"><h1>儲存市場雙週報<small>企業級</small></h1><div class="stamp num">更新 2026-12-08 15:17（台北）・ 下次 12/15</div></div>
+  <div class="summary"><span class="k">本期變化</span>企業級 SSD 每 TB <b class="num">$539</b>　｜　競品企業級新消息 <b class="num">3</b> 則　｜　TrendForce 企業級 SSD 價格新說法 <b class="num">1</b> 篇　｜　出了新一季 eSSD 品牌排名　｜　韓國 ICT 出口報導更新至 <b class="num">11-16</b></div>
+  <nav class="toc"><a href="#quote">企業級 SSD 報價</a><a href="#price">合約價方向</a><a href="#comp">競品動態</a><a href="#share">市佔與研調</a><a href="#macro">景氣訊號</a><a href="#events">展會</a><a href="#fresh">資料新鮮度</a></nav>
+</header>
+
+<section id="quote"><h2>企業級 SSD 報價</h2>
+<p class="lead">實際在賣的企業級 NVMe SSD 標價，換算成每 TB 美元。每兩週記一次，慢慢累積成走勢。</p>
+
+<div class="tiles"><div class="tile"><div class="lab">全部（有貨、3.84TB 以上）</div><div class="big num">$539<small>／TB</small></div><div class="sub"><span class="muted">第一期，下期開始比較</span></div><div class="sub">9 款取中位數</div></div><div class="tile"><div class="lab"><i class="sw s1"></i>PCIe 5.0</div><div class="big num">$559<small>／TB</small></div><div class="sub"><span class="muted">第一期，下期開始比較</span></div><div class="sub">2 款</div></div><div class="tile"><div class="lab"><i class="sw s2"></i>PCIe 4.0</div><div class="big num">$531<small>／TB</small></div><div class="sub"><span class="muted">第一期，下期開始比較</span></div><div class="sub">5 款</div></div></div>
+<div class="card chart"><div class="legend"><span><i class="sw s1"></i>PCIe 5.0</span><span><i class="sw s2"></i>PCIe 4.0</span>
+<span class="muted">每 TB 售價中位數 ・ 每兩週一點</span></div><svg viewBox="0 0 720 220" role="img" aria-label="企業級 SSD 每 TB 售價中位數走勢（PCIe 5.0、PCIe 4.0）"><line x1="56" y1="145.2" x2="610" y2="145.2" class="grid"/><text x="48" y="149.2" class="axis" text-anchor="end">$525</text><line x1="56" y1="92.1" x2="610" y2="92.1" class="grid"/><text x="48" y="96.1" class="axis" text-anchor="end">$550</text><line x1="56" y1="38.9" x2="610" y2="38.9" class="grid"/><text x="48" y="42.9" class="axis" text-anchor="end">$575</text><text x="333.0" y="212" class="axis" text-anchor="middle">12/8</text><circle cx="333.0" cy="73.4" r="4.5" class="dot s1"><title>PCIe 5.0 $559/TB</title></circle><circle cx="333.0" cy="132.6" r="4.5" class="dot s2"><title>PCIe 4.0 $531/TB</title></circle><text x="343.0" y="77.4" class="endlab">PCIe 5.0 $559</text><text x="343.0" y="136.6" class="endlab">PCIe 4.0 $531</text></svg><p class="foot">目前只有 1 期資料。每兩週多一個點，約兩個月後就能看出走勢。</p></div>
+<div class="warnbox"><b>⚠ 價格異常，待確認</b>（有貨，但每 TB 不到中位數一半或超過兩倍，已排除在指數外）<ul><li><a href="https://store.supermicro.com/us_en/7-68tb-nvme-hds-ten-kxdzdrjj7t68.html" target="_blank" rel="noopener">Kioxia XD7P 7.68TB</a>：$1,680，每 TB $219</li></ul></div>
+<h3>固定追蹤清單</h3><div class="card tbl"><table><thead><tr><th>型號</th><th class="r">容量</th><th>介面</th><th class="r">售價</th><th class="r">每 TB</th><th class="r">比上一期</th><th>庫存</th></tr></thead><tbody><tr><td><a href="https://store.supermicro.com/us_en/7-68tb-nvme-hds-t3n-kcd8dpje7t68.html" target="_blank" rel="noopener">Kioxia CD8P</a><div class="muted">E3.S</div></td><td class="r num">7.68TB</td><td>PCIe 5.0</td><td class="r num">$4,337</td><td class="r num"><b>$565</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/15-36tb-nvme-hds-t3n-kcd8dpje15t3.html" target="_blank" rel="noopener">Kioxia CD8P</a><div class="muted">E3.S</div></td><td class="r num">15.36TB</td><td>PCIe 5.0</td><td class="r num">$8,492</td><td class="r num"><b>$553</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/3-84tb-nvme-pcie4-hds-mmn-mtfdkbg3t8tfr1bc.html" target="_blank" rel="noopener">Micron 7450</a><div class="muted">M.2</div></td><td class="r num">3.84TB</td><td>PCIe 4.0</td><td class="r num">$1,579</td><td class="r num"><b>$411</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/3-84tb-nvme-pcie4-hds-sun0-mzql23t8hclsa7.html" target="_blank" rel="noopener">Samsung PM9A3</a><div class="muted">U.2</div></td><td class="r num">3.84TB</td><td>PCIe 4.0</td><td class="r num">$3,908</td><td class="r num"><b>$1,018</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/7-68tb-hds-ien-ssdpfukx076t1o-s.html" target="_blank" rel="noopener">Solidigm TLC</a><div class="muted">E1.S</div></td><td class="r num">7.68TB</td><td>—</td><td class="r num">$4,137</td><td class="r num"><b>$539</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/15-3-hds-ien0-sbfpfubu153t.html" target="_blank" rel="noopener">Solidigm QLC</a><div class="muted">E1.S</div></td><td class="r num">15.3TB</td><td>—</td><td class="r num">$7,119</td><td class="r num"><b>$465</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/3-84tb-nvme-pcie4-hds-wun1-0ts2461.html" target="_blank" rel="noopener">Western Digital SN655</a><div class="muted">U.3</div></td><td class="r num">3.84TB</td><td>PCIe 4.0</td><td class="r num">$2,093</td><td class="r num"><b>$545</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr><tr><td><a href="https://store.supermicro.com/us_en/7-68tb-nvme-pcie4-hds-wun1-0ts2462.html" target="_blank" rel="noopener">Western Digital SN655</a><div class="muted">U.3</div></td><td class="r num">7.68TB</td><td>PCIe 4.0</td><td class="r num">$4,077</td><td class="r num"><b>$531</b></td><td class="r"><span class="delta flat">—</span></td><td>有貨</td></tr></tbody></table></div>
+<h3>這兩週漲跌</h3><div class="card tbl"><p class="empty">第一期還沒有上一期可比，下期開始列出漲跌。</p></div>
+<h3>瑞典對照（同款交叉驗證）</h3><div class="card tbl"><table><thead><tr><th>型號</th><th class="r">容量</th><th class="r">美國 Supermicro</th><th class="r">瑞典 Prisjakt（扣稅）</th><th class="r">差異</th></tr></thead><tbody><tr><td>CD8P</td><td class="r num">7.68TB</td><td class="r num"><a href="https://store.supermicro.com/us_en/7-68tb-nvme-hds-t3n-kcd8dpje7t68.html" target="_blank" rel="noopener">$565</a></td><td class="r num"><a href="https://www.prisjakt.nu/produkt.php?p=13541204" target="_blank" rel="noopener">$507</a></td><td class="r"><span class="num">-10%</span></td></tr><tr><td>CD8P</td><td class="r num">15.36TB</td><td class="r num"><a href="https://store.supermicro.com/us_en/15-36tb-nvme-hds-t3n-kcd8dpje15t3.html" target="_blank" rel="noopener">$553</a></td><td class="r num"><a href="https://www.prisjakt.nu/produkt.php?p=13541197" target="_blank" rel="noopener">$545</a></td><td class="r"><span class="num">-1%</span></td></tr><tr><td>PM9A3</td><td class="r num">3.84TB</td><td class="r num"><a href="https://store.supermicro.com/us_en/3-84tb-nvme-pcie4-hds-smn0-mz1l23t8hblaa7.html" target="_blank" rel="noopener">$434</a></td><td class="r num"><a href="https://www.prisjakt.nu/produkt.php?p=5858433" target="_blank" rel="noopener">$390</a></td><td class="r"><span class="num">-10%</span></td></tr></tbody></table><p class="foot">每 TB 美元。瑞典最低價扣 25% 營業稅後，用歐洲央行匯率 1 美元 = 10.32 瑞典克朗換算。差異超過 30% 標 ⚠，可能其中一邊價格沒更新。</p></div>
+<p class="foot">來源：Supermicro 官方商店（美國）標價，共 30 款企業級 NVMe SSD，其中 11 款缺貨。
+這是零售標價、不是合約價，<b>看方向、不看絕對價位</b>。缺貨款常留著漲價前的舊標價，所以指數只算有貨的。</p>
+</section>
+
+<section id="price"><h2>合約價方向（TrendForce）</h2>
+<p class="lead">TrendForce 新聞稿裡提到企業級 SSD 價格的句子，<b>原文照引、不改寫</b>，點標題看全文。
+免費管道沒有每週的企業級 SSD 報價，這裡大約每季更新一次；TrendForce 的價格表是圖片，只能引用文字。</p>
+<div class="quote isnew"><div class="qh"><span class="d num">2026-12-07</span><span><a href="https://www.trendforce.com/presscenter/news/20261207-13341.html" target="_blank" rel="noopener">Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce</a> <span class="newpill">NEW</span></span></div><blockquote>Coupled with aggressive restocking activities in the Chinese market at the time and a nearly 20% QoQ increase in contract prices, the combined revenue of the global top five enterprise SSD brands (suppliers) reached US$55.69 billion, representing a 48.2% QoQ increase.</blockquote><blockquote>Consequently, the upward momentum of enterprise SSD shipments and price trends will be constrained, leading to a noticeable slowdown in industry revenue growth.</blockquote></div><div class="quote"><div class="qh"><span class="d num">2026-11-19</span><span><a href="https://www.trendforce.com/presscenter/news/20261119-13314.html" target="_blank" rel="noopener">NAND Flash Prices Set to Decline in 2027 as Chinese CSP Order Cuts Outweigh North American Demand Growth, Says TrendForce</a></span></div><blockquote>NAND Flash prices forecast to fall 0–5% QoQ in 1Q27, with all product categories entering a downward cycle from 2Q27 TrendForce notes that continued downward revisions to global consumer electronics shipments, along with reduced enterprise SSD orders in China, have already begun to weigh on NAND Flash contract prices in the fourth quarter of 2026.</blockquote></div><div class="quote"><div class="qh"><span class="d num">2026-09-30</span><span><a href="https://www.trendforce.com/presscenter/news/20260930-13258.html" target="_blank" rel="noopener">AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists, Says TrendForce</a></span></div><blockquote>Enterprise SSD price growth is therefore expected to accelerate in 4Q26, making it the only memory product category to see a larger increase than in the previous quarter.</blockquote></div><div class="quote"><div class="qh"><span class="d num">2026-09-21</span><span><a href="https://www.trendforce.com/presscenter/news/20260921-13246.html" target="_blank" rel="noopener">Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26, Says TrendForce</a></span></div><blockquote>This has given NAND Flash suppliers greater control over capacity allocation and pricing in the enterprise segment, while further supporting continued increases in enterprise SSD prices.</blockquote></div><div class="quote"><div class="qh"><span class="d num">2026-09-01</span><span><a href="https://www.trendforce.com/presscenter/news/20260901-13210.html" target="_blank" rel="noopener">Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors’ Revenue to Nearly US$37.59 Billion in 2Q26, Says TrendForce</a></span></div><blockquote>Increased shipment volumes and higher contract prices are expected to propel the combined revenue of the top five enterprise SSD brands to double quarter-over-quarter, reaching $37.59 billion in 2Q26—a staggering 103.6% increase.</blockquote></div><div class="quote"><div class="qh"><span class="d num">2026-08-25</span><span><a href="https://www.trendforce.com/presscenter/news/20260825-13198.html" target="_blank" rel="noopener">Memory Prices Soar; DRAM and NAND Flash to Account for 68% of Major CSP CapEx in 2027, Says TrendForce</a></span></div><blockquote>Meanwhile, a similar trend is unfolding in NAND Flash, with enterprise SSD prices rising by around 35% in 2H25 and projected to surge by a cumulative 235% in 2026.</blockquote></div>
+</section>
+
+<section id="comp"><h2>競品動態</h2>
+<p class="lead">只收原廠官方發布、近 45 天的企業級（資料中心、伺服器、AI 基礎設施）與財報新聞；遊戲、記憶卡、隨身碟等消費性產品不收。
+標 NEW 的是上一期之後才出現的，有新消息的國家會自動展開。</p>
+<details class="country" ><summary><span class="cn">韓國</span><span class="muted">Samsung、SK hynix、Solidigm</span></summary><div class="vendors"><div class="vendor"><h4>Samsung</h4><ul><li class="none">近 45 天沒有企業級官方消息</li></ul></div><div class="vendor"><h4>SK hynix</h4><ul><li class=""><span class="d num">10-28</span><span><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYNk5BVXZTQ0ZCUmZxR3RmMElpTmdyT0drNHh1N3A0eXRtTWtFYXRYaENReHNCSUZwS0oyTkM2ZXNnNm5ZS2ZlRjBVdmplMjhpbTF6QTBfY3ZrUjAwVmk0LTZudw?oc=5" target="_blank" rel="noopener">SK hynix Announces 3Q26 Financial Results</a></span></li></ul></div><div class="vendor"><h4>Solidigm</h4><ul><li class=""><span class="d num">11-04</span><span><a href="https://news.solidigm.com/en-WW/274131-from-die-to-drive-solidigm-leaders-on-floating-gate-nand-technology/" target="_blank" rel="noopener">From Die to Drive: Solidigm Leaders on Floating Gate NAND Technology</a></span></li></ul></div></div></details><details class="country" open><summary><span class="cn">日本</span><span class="muted">Kioxia</span><span class="newpill">2 NEW</span></summary><div class="vendors"><div class="vendor"><h4>Kioxia</h4><ul><li class="isnew"><span class="d num">11-27</span><span><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5xaFhLdDFEcUlkUlJYMWVldG85bC1pSjhiOGYtRFVfSmFQRDQ2c1JxQUFjZ0lVTDF4eTJ5UFQ3Y1F0VlBLMkVwd1cwYXJKWkF3NHVRTnlWblNWV3VITkdCVzJpY2lxMWY0M29xQ201dEQ3UU13?oc=5" target="_blank" rel="noopener">KIOXIA and NVIDIA collaborate to expand effective high-bandwidth memory capacity with SSDs</a> <span class="newpill">NEW</span></span></li><li class="isnew"><span class="d num">11-26</span><span><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5CeHUwLV80UWE4RTg5ZFRjbkN3Zm1JcDJnbkRGMF9oM09pRFk2dEtKQkF6R09JMENiREJPQTBValFXek4zQUZhSlZKeU81R3pLblZ5cVZwcGhtMHM4MzRuUFJBZzNONWkzYjlaUlJQWTY?oc=5" target="_blank" rel="noopener">KIOXIA GP2 Series SSD Delivers New Levels of Performance for GPU Memory Expansion</a> <span class="newpill">NEW</span></span></li><li class=""><span class="d num">11-11</span><span><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUHhTbDY3c1dWOFZveEo5WGJTdnBqRDN4RS1tVVZralRJaDhBOGdkRU5fQTlUOEhnWHR1UW1yWWJqUkl6dlhXMmdGeFZkanl2VmtfM2FRc21jSlZUbi1vWE1ZQ3lZTzlMc0FxZ29CdDhGOVBING1OUGs1c1Q?oc=5" target="_blank" rel="noopener">KIOXIA and Dell Technologies Collaborate on the Industry’s First 157 PB Single-Rack Object Store Redefining Storage Economics</a></span></li></ul></div></div></details><details class="country" ><summary><span class="cn">美國</span><span class="muted">Micron、Sandisk</span></summary><div class="vendors"><div class="vendor"><h4>Micron</h4><ul><li class=""><span class="d num">11-19</span><span><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUXUtWHIzTERGUnA1OXE5dGM2SV9fV3BPcXVGaVNRN0liUnNkMVdOdy1RdGI4RnpDU3hrNGdyS0VzN25yVENsR01ESWI2UVZKY0hkNUNiclRBU1ZjaXAxNTdpdkVfNjRvMkdGb0xCNnhIM1F2aEhCR1JPZTNDNTBuYnVTdWtERG5OMUJPVnA1VzZUNjh3QUpKWF85VW1hX2FaY1JmTzljXzV0RUJxWndOclExbFZrVXBiSmtabzh6Ml8wUGRYbnlyaXdVNUZaM2M0ZWpyYmVUb0NsUQ?oc=5" target="_blank" rel="noopener">Micron Technology to Report Fiscal First Quarter Results on December 17, 2026</a></span></li></ul></div><div class="vendor"><h4>Sandisk</h4><ul><li class=""><span class="d num">10-29</span><span><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnVXQ1ctb1pwblJrdmJYbjVOaFJndzA3elYzVk1ScndZRVk3T0pVaVdXUTFILXlnVnhGOWlnRnY5dy1ldDVxQU9lc3lULVVtU1lHTnA0QkZVU05ITVpKOVFpTDFBMzdHeVpFUHF4a3dQaFpad3JaQnIyNEtBY25qZDZ5Ungxcy1FZS1xbzFLdF9sWWZQZkRWanN1Zk9TN19WWjZLdzZDS0Z3UEdWZlhwMXc0SEdILUhmSmR3U0FleWdYRXYyVkRvdmNYVQ?oc=5" target="_blank" rel="noopener">Sandisk Reports Fiscal First Quarter 2027 Financial Results</a></span></li></ul></div></div></details><details class="country" ><summary><span class="cn">中國</span><span class="muted">YMTC 長江存儲、江波龍 Longsys、大普微 DapuStor</span></summary><div class="vendors"><div class="vendor"><h4>YMTC 長江存儲</h4><ul><li class="none">近 45 天沒有企業級官方消息</li></ul></div><div class="vendor"><h4>江波龍 Longsys</h4><ul><li class="none">近 45 天沒有企業級官方消息</li></ul></div><div class="vendor"><h4>大普微 DapuStor</h4><ul><li class=""><span class="d num">11-09</span><span><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QSE1QTE9pczhza3kwa1JuOUlaQVpZb21LVW9aZ2hhX1BGeHZKTzB5NXA1OHVYSEloejZDQ0IyUnNXWEdLcjhEblNnNV9jUQ?oc=5" target="_blank" rel="noopener">DapuStor Launches Enterprise NVMe M.2 Boot Drive, Built for High-Performance Data Centers</a></span></li><li class=""><span class="d num">11-06</span><span><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TVTBqVEVOM1NnUUlHR19xQ3dxU0x3WXI2elEyQjBiX2RmZVZPbWdqMnY1LVJPVmY5OUFROEhZSnotNEY1YnAzMTUtUFlZUQ?oc=5" target="_blank" rel="noopener">DapuStor Showcased Enterprise SSDs and Storage Technologies at NAS 2026</a></span></li></ul></div></div></details><details class="country" open><summary><span class="cn">台灣</span><span class="muted">慧榮 SMI、威剛 ADATA、宜鼎 Innodisk</span><span class="newpill">1 NEW</span></summary><div class="vendors"><div class="vendor"><h4>慧榮 SMI</h4><ul><li class=""><span class="d num">11-12</span><span><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFZYeXJ5WlVMd2tsRFIxLXpmLTVFbDJFVUEwdElzTmVEN2Zrc2ZESnFoY0lCQkV1QVNwcHlZNnZZODk0R0xoRFRLVXJEdE1mcE1nM3BpaEJmdG5sTTdldlpkT19lWndHTmRncEhRazRfVjlydVQ2N1FwMmlqWjhVc3pnOFQ3M0RWSlFoUDdsRmNERzZKLUVScXFnR1dQWTJrcTZuUjBxNnFTdmpZVlVpQ0VSb2FVdTd4Tk0xdE5MOVVidw?oc=5" target="_blank" rel="noopener">Silicon Motion Showcases Next-Generation Enterprise Storage Solutions to Power Agentic AI Infrastructure at SC26</a></span></li></ul></div><div class="vendor"><h4>威剛 ADATA</h4><ul><li class="isnew"><span class="d num">12-07</span><span><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEREwwX3N4andqYm1WM0l1Y21fN0gzX09IdjB2Sl9aWlRSbXRUMWVTZlRyYXBZQjY1bWxZTEwtWXoyYzhsSWUybVM5SQ?oc=5" target="_blank" rel="noopener">ADATA Monthly Sales Report of November 2026</a> <span class="newpill">NEW</span></span></li><li class=""><span class="d num">11-06</span><span><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTODlWUTRXUzRHZEhkV0puY19sNVhhc0tURElqbGJGekd0aHpXQVYyZ25nemtpbFhCNDdtMFJpRWtKTUw5b24xOXR0UQ?oc=5" target="_blank" rel="noopener">ADATA Monthly Sales Report of October 2026</a></span></li><li class=""><span class="d num">10-29</span><span><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xSS1xWGNuX1U0WFIybXFXNHRtaXl6SHZ4MXpSMk1ac1dxMmFHeWpubGxGcXc3WjUydTRwOUFwNUJnYWJaaUdkcFlqRQ?oc=5" target="_blank" rel="noopener">ADATA Announces Q3 2026 Financial Results</a></span></li></ul></div><div class="vendor"><h4>宜鼎 Innodisk</h4><ul><li class="none">近 45 天沒有企業級官方消息</li></ul></div></div></details>
+</section>
+
+<section id="share"><h2>市佔與研調</h2>
+<div class="two">
+  <div class="card"><h3>最新一季 eSSD 品牌營收排名</h3><a class="bigsrc" href="https://www.trendforce.com/presscenter/news/20261207-13341.html" target="_blank" rel="noopener">Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce</a><div class="sub num">2026-12-07 ・ TrendForce 新聞稿 ・  <span class="newpill">NEW</span></div></div>
+  <div class="card"><h3>TrendForce 企業級相關新聞稿</h3><ul class="plain"><li><span class="d num">12-07</span><span><a href="https://www.trendforce.com/presscenter/news/20261207-13341.html" target="_blank" rel="noopener">Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce</a> <span class="newpill">NEW</span></span></li><li><span class="d num">11-19</span><span><a href="https://www.trendforce.com/presscenter/news/20261119-13314.html" target="_blank" rel="noopener">NAND Flash Prices Set to Decline in 2027 as Chinese CSP Order Cuts Outweigh North American Demand Growth, Says TrendForce</a></span></li><li><span class="d num">09-21</span><span><a href="https://www.trendforce.com/presscenter/news/20260921-13246.html" target="_blank" rel="noopener">Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26, Says TrendForce</a></span></li><li><span class="d num">09-01</span><span><a href="https://www.trendforce.com/presscenter/news/20260901-13210.html" target="_blank" rel="noopener">Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors’ Revenue to Nearly US$37.59 Billion in 2Q26, Says TrendForce</a></span></li><li><span class="d num">08-25</span><span><a href="https://www.trendforce.com/presscenter/news/20260825-13198.html" target="_blank" rel="noopener">Memory Prices Soar; DRAM and NAND Flash to Account for 68% of Major CSP CapEx in 2027, Says TrendForce</a></span></li><li><span class="d num">06-11</span><span><a href="https://www.trendforce.com/presscenter/news/20260611-13092.html" target="_blank" rel="noopener">AI Agent Boom Triggers Enterprise SSD Supply Crunch; Top Five Enterprise SSD Brands Post Record US$18.46 Billion Revenue in 1Q26, Says TrendForce</a></span></li></ul></div>
+</div>
+</section>
+
+<section id="macro"><h2>景氣訊號</h2>
+<div class="card"><h3>韓國 ICT 出口（含 SSD）報導</h3><ul class="plain"><li><span class="d num">11-16</span><span><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnVHQXRDOU1fcnNxd1dUY2VtQVVGZDh1ekhmLWJSME02YkdTQmYwQjIzblVKc00wNTVjTW9PSExYN01XUzFkRWpGaDUxQTR4UnpERlNVNk5RQWVUcUtxLVdXTWltVUhqOURkdWNtbHlrNkhNSnNENG5HMFlaaUlaVGhzNXBPc3VuY1FEQlJmcWJYdEgyRVJ6a2dmZlJyejNCSW9RblZudlhUbC15WURhYkMwN2pBV2xvR1RwNXpWQ2dsZHFsY2YwVUJn?oc=5" target="_blank" rel="noopener">South Korea earns $70.35 billion from ICT exports in October, driven by AI chip demand</a> <span class="muted">myRepublica</span></span></li><li><span class="d num">11-16</span><span><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0o5eUhlMGhQUWd6Z3FMcTNRb0NBWXhRcjM4SEtUb2N0Z1ZQYmdZMFJ1dFNlTHkwckJJR19iUV8tRlBQWVI2VFh3Q1VpTnYxc2tHR29CdUVLVmYxZl9IUkp6azRtVFduNnZFenZmZjBCRk54bXZ2STB1S05ocjdPQno3cVVKYjVhaGRXTkx5TzVoVklKak0zVA?oc=5" target="_blank" rel="noopener">AI boom drives ICT exports up 202% to $70.35B in October</a> <span class="muted">Communications Today</span></span></li><li><span class="d num">11-15</span><span><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9MajR2TkVINkprT0dFMUpHbTRPUVBYVFpibHNjWmdEelZ2SU8tbDJUTjdPSUVUelpnQXlxQU9rQTEtNW9qMzk0R25DR083N0hrZ1hDQmNIek04WHpsNUE2bVNucEduanFRZTlIdnJXY3lJVFhoQ1lDYndiUm9IZw?oc=5" target="_blank" rel="noopener">South Korea’s October 2026 ICT Exports Hit $70.35 Billion on AI Chip Demand</a> <span class="muted">CASRAI</span></span></li></ul>
+<p class="foot">韓國 SSD 出口以企業級為主。韓國科技部每月中公布，官方網站是韓文，這裡只放英文媒體報導的標題與連結。</p></div>
+</section>
+
+<section id="events"><h2>展會行事曆</h2>
+<div class="card"><ul class="plain"><li><span class="d num">1/6–1/9</span><span><a href="https://www.ces.tech/" target="_blank" rel="noopener">CES 2027</a> <span class="muted">拉斯維加斯 ・ 還有 29 天</span></span></li></ul><p class="foot">只列已公布官方日期的展會，點名稱看官方來源。</p></div>
+</section>
+
+<section id="fresh"><h2>資料新鮮度</h2>
+<div class="card"><table><thead><tr><th>資料源</th><th>最新資料日</th><th>狀態</th></tr></thead><tbody><tr class=""><td>Supermicro 企業級 SSD 標價（30 款）</td><td class="num">2026-12-08</td><td>正常</td></tr><tr class=""><td>Prisjakt 瑞典對照</td><td class="num">2026-12-08</td><td>正常</td></tr><tr class=""><td>TrendForce 新聞稿</td><td class="num">2026-12-07</td><td>正常</td></tr><tr class=""><td>企業級 SSD 價格引文</td><td class="num">2026-12-07</td><td>約每季一次</td></tr><tr class=""><td>eSSD 季度品牌排名</td><td class="num">2026-12-07</td><td>每季一次</td></tr><tr class=""><td>競品官方消息（13 家）</td><td class="num">2026-12-07</td><td>正常</td></tr><tr class=""><td>韓國 ICT 出口報導</td><td class="num">2026-11-16</td><td>正常</td></tr></tbody></table></div>
+</section>
+
+<footer>每月 1 日、15 日 09:00（台北）自動更新。所有內容來自公開免費資料，每則附原始連結；抓不到的顯示「—」，不補猜測值。</footer>
+</div></body></html>
