@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-08T15:17+08:00",
+ "updated": "2026-12-16T03:57+08:00",
  "seen_links": [
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSjRPcFktanVDNXFQSUhPV2VRSGpCNWdwTVQxR01CMDNodVhjMS1aUEh6ME1QcC1iazBMYmFQOEFOOXlZcmhzY1YwZ01ibzV5Y2NGMTRlOHE5NXB2NzJNSFZQemt6UVpleHY2dHZpZUpvRmVXZE9hMXJYelU5cER0ajRsZEZFTi04Ym1uZmh4dzBjVW5fb1NTQjNCQy1TZ0dPMzRzWUN0SWZJODNYdDBtZVpMWWpMRDBqZThhQVdhREFYaVhwNFVyQWJ4VlQzV2xM?oc=5",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUXUtWHIzTERGUnA1OXE5dGM2SV9fV3BPcXVGaVNRN0liUnNkMVdOdy1RdGI4RnpDU3hrNGdyS0VzN25yVENsR01ESWI2UVZKY0hkNUNiclRBU1ZjaXAxNTdpdkVfNjRvMkdGb0xCNnhIM1F2aEhCR1JPZTNDNTBuYnVTdWtERG5OMUJPVnA1VzZUNjh3QUpKWF85VW1hX2FaY1JmTzljXzV0RUJxWndOclExbFZrVXBiSmtabzh6Ml8wUGRYbnlyaXdVNUZaM2M0ZWpyYmVUb0NsUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xSS1xWGNuX1U0WFIybXFXNHRtaXl6SHZ4MXpSMk1ac1dxMmFHeWpubGxGcXc3WjUydTRwOUFwNUJnYWJaaUdkcFlqRQ?oc=5",
   "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEREwwX3N4andqYm1WM0l1Y21fN0gzX09IdjB2Sl9aWlRSbXRUMWVTZlRyYXBZQjY1bWxZTEwtWXoyYzhsSWUybVM5SQ?oc=5",
@@ -9,13 +10,36 @@
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TVTBqVEVOM1NnUUlHR19xQ3dxU0x3WXI2elEyQjBiX2RmZVZPbWdqMnY1LVJPVmY5OUFROEhZSnotNEY1YnAzMTUtUFlZUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYNk5BVXZTQ0ZCUmZxR3RmMElpTmdyT0drNHh1N3A0eXRtTWtFYXRYaENReHNCSUZwS0oyTkM2ZXNnNm5ZS2ZlRjBVdmplMjhpbTF6QTBfY3ZrUjAwVmk0LTZudw?oc=5",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CeHUwLV80UWE4RTg5ZFRjbkN3Zm1JcDJnbkRGMF9oM09pRFk2dEtKQkF6R09JMENiREJPQTBValFXek4zQUZhSlZKeU81R3pLblZ5cVZwcGhtMHM4MzRuUFJBZzNONWkzYjlaUlJQWTY?oc=5",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NaUotLTZLQ1d0YmFaY2hOdEF2aFZiRHpJQTFuR3hTZTdFRVhxRTQ1c1J6cWRremFFZloxRUVRUlcyaVRpMHp4QWs1OGsxVzJHSWpIT0tPY0VhMzZ6REItV1BuaDgzU2c0a0wwREdMc0phTUQ0?oc=5",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNVdTdzR3bzJINlRxZnZPQXd6OF9oank1QnJfU0NHRlAzaVNFLVBidUZLb18zdHFod1JYd3JNZkxicEpqamU2elQzS0UwRVB1TUxFaWZFQjJGX2hKa3VXd1laYnRjT19CaC12cEtYb3pzY3p3?oc=5",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xaFhLdDFEcUlkUlJYMWVldG85bC1pSjhiOGYtRFVfSmFQRDQ2c1JxQUFjZ0lVTDF4eTJ5UFQ3Y1F0VlBLMkVwd1cwYXJKWkF3NHVRTnlWblNWV3VITkdCVzJpY2lxMWY0M29xQ201dEQ3UU13?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUHhTbDY3c1dWOFZveEo5WGJTdnBqRDN4RS1tVVZralRJaDhBOGdkRU5fQTlUOEhnWHR1UW1yWWJqUkl6dlhXMmdGeFZkanl2VmtfM2FRc21jSlZUbi1vWE1ZQ3lZTzlMc0FxZ29CdDhGOVBING1OUGs1c1Q?oc=5",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFZYeXJ5WlVMd2tsRFIxLXpmLTVFbDJFVUEwdElzTmVEN2Zrc2ZESnFoY0lCQkV1QVNwcHlZNnZZODk0R0xoRFRLVXJEdE1mcE1nM3BpaEJmdG5sTTdldlpkT19lWndHTmRncEhRazRfVjlydVQ2N1FwMmlqWjhVc3pnOFQ3M0RWSlFoUDdsRmNERzZKLUVScXFnR1dQWTJrcTZuUjBxNnFTdmpZVlVpQ0VSb2FVdTd4Tk0xdE5MOVVidw?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRTBOcmNqaEZteEhuUk9sNXRFTFhvZWNQdlZVeWQ2YzNTaXZaamRQc0RDSVRzX0ZIZVRWWFJ5akNETVdXUWFHb1pBS2RqMVVGamxHN1RicGcwM05Dc2dUbDVzWFF2eEM1TFJUS2tnRGZBNDBrVnZiZFVQUlc5ZU1ZVEg2NnQtUWQ0Wnk4UndhOEhsNjBEOHJ5enlqVVZQYWNyNGpoclFjTUNMc3lSRlRzQTVnbEJZRG9GUjFWZDNqUl9DUQ?oc=5",
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnVXQ1ctb1pwblJrdmJYbjVOaFJndzA3elYzVk1ScndZRVk3T0pVaVdXUTFILXlnVnhGOWlnRnY5dy1ldDVxQU9lc3lULVVtU1lHTnA0QkZVU05ITVpKOVFpTDFBMzdHeVpFUHF4a3dQaFpad3JaQnIyNEtBY25qZDZ5Ungxcy1FZS1xbzFLdF9sWWZQZkRWanN1Zk9TN19WWjZLdzZDS0Z3UEdWZlhwMXc0SEdILUhmSmR3U0FleWdYRXYyVkRvdmNYVQ?oc=5",
   "https://news.solidigm.com/en-WW/274131-from-die-to-drive-solidigm-leaders-on-floating-gate-nand-technology/"
  ],
  "tf_items": [
+  {
+   "title": "Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Shipments Ramp Up and Mature-Node Price Hikes Take Effect, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261209-13347.html",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce",
+   "link": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+   "date": "2026-12-08"
+  },
   {
    "title": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
    "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
@@ -540,7 +564,8 @@
   "https://www.trendforce.com/presscenter/news/20261127-13327.html",
   "https://www.trendforce.com/presscenter/news/20261130-13330.html",
   "https://www.trendforce.com/presscenter/news/20261202-13336.html",
-  "https://www.trendforce.com/presscenter/news/20261207-13341.html"
+  "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+  "https://www.trendforce.com/presscenter/news/20261209-13347.html"
  ],
  "tf_price": [
   {
@@ -615,11 +640,21 @@
     "2026-12-08",
     2849.0,
     false
+   ],
+   [
+    "2026-12-16",
+    2849.0,
+    false
    ]
   ],
   "HDS-TMN-KXG80ZN84T09": [
    [
     "2026-12-08",
+    1670.0,
+    false
+   ],
+   [
+    "2026-12-16",
     1670.0,
     false
    ]
@@ -629,11 +664,21 @@
     "2026-12-08",
     1680.0,
     true
+   ],
+   [
+    "2026-12-16",
+    1680.0,
+    true
    ]
   ],
   "HDS-TUN0-KCD6XLUL960G": [
    [
     "2026-12-08",
+    350.0,
+    false
+   ],
+   [
+    "2026-12-16",
     350.0,
     false
    ]
@@ -643,11 +688,21 @@
     "2026-12-08",
     2642.0,
     false
+   ],
+   [
+    "2026-12-16",
+    2642.0,
+    true
    ]
   ],
   "HDS-SUN0-MZQL23T8HCLSA7": [
    [
     "2026-12-08",
+    3908.0,
+    true
+   ],
+   [
+    "2026-12-16",
     3908.0,
     true
    ]
@@ -657,11 +712,21 @@
     "2026-12-08",
     1320.0,
     true
+   ],
+   [
+    "2026-12-16",
+    1320.0,
+    false
    ]
   ],
   "HDS-SMN0-MZ1L2960HCJRA7": [
    [
     "2026-12-08",
+    1360.0,
+    true
+   ],
+   [
+    "2026-12-16",
     1360.0,
     true
    ]
@@ -671,11 +736,21 @@
     "2026-12-08",
     1667.0,
     true
+   ],
+   [
+    "2026-12-16",
+    1667.0,
+    true
    ]
   ],
   "HDS-SMN0-MZ1L21T9HCLSA7": [
    [
     "2026-12-08",
+    2573.0,
+    true
+   ],
+   [
+    "2026-12-16",
     2573.0,
     true
    ]
@@ -685,11 +760,21 @@
     "2026-12-08",
     271.0,
     true
+   ],
+   [
+    "2026-12-16",
+    271.0,
+    true
    ]
   ],
   "HDS-MMN-MTFDKBA960TFR1BC": [
    [
     "2026-12-08",
+    1430.0,
+    true
+   ],
+   [
+    "2026-12-16",
     1430.0,
     true
    ]
@@ -699,11 +784,21 @@
     "2026-12-08",
     3250.0,
     false
+   ],
+   [
+    "2026-12-16",
+    3250.0,
+    false
    ]
   ],
   "HDS-MUN-MTFDKCC7T6TGH1BC": [
    [
     "2026-12-08",
+    1834.0,
+    false
+   ],
+   [
+    "2026-12-16",
     1834.0,
     false
    ]
@@ -713,11 +808,21 @@
     "2026-12-08",
     790.0,
     false
+   ],
+   [
+    "2026-12-16",
+    790.0,
+    false
    ]
   ],
   "HDS-MMN-MTFDKBG3T8TFR1BC": [
    [
     "2026-12-08",
+    1579.0,
+    true
+   ],
+   [
+    "2026-12-16",
     1579.0,
     true
    ]
@@ -727,11 +832,21 @@
     "2026-12-08",
     221.0,
     true
+   ],
+   [
+    "2026-12-16",
+    221.0,
+    true
    ]
   ],
   "HDS-T3N-KCD8DPJE7T68": [
    [
     "2026-12-08",
+    4337.0,
+    true
+   ],
+   [
+    "2026-12-16",
     4337.0,
     true
    ]
@@ -741,11 +856,21 @@
     "2026-12-08",
     2644.0,
     false
+   ],
+   [
+    "2026-12-16",
+    2644.0,
+    false
    ]
   ],
   "HDS-T3N-KCD8DPJE15T3": [
    [
     "2026-12-08",
+    8492.0,
+    true
+   ],
+   [
+    "2026-12-16",
     8492.0,
     true
    ]
@@ -755,11 +880,21 @@
     "2026-12-08",
     2061.0,
     false
+   ],
+   [
+    "2026-12-16",
+    2061.0,
+    false
    ]
   ],
   "HDS-WUN1-0TS2462": [
    [
     "2026-12-08",
+    4077.0,
+    true
+   ],
+   [
+    "2026-12-16",
     4077.0,
     true
    ]
@@ -769,11 +904,21 @@
     "2026-12-08",
     2093.0,
     true
+   ],
+   [
+    "2026-12-16",
+    2093.0,
+    true
    ]
   ],
   "HDS-TMN0-KXG60ZNV512G": [
    [
     "2026-12-08",
+    78.0,
+    true
+   ],
+   [
+    "2026-12-16",
     78.0,
     true
    ]
@@ -783,11 +928,21 @@
     "2026-12-08",
     40.0,
     false
+   ],
+   [
+    "2026-12-16",
+    40.0,
+    false
    ]
   ],
   "HDS-TMN0-KXG60ZNV1T02": [
    [
     "2026-12-08",
+    104.0,
+    false
+   ],
+   [
+    "2026-12-16",
     104.0,
     false
    ]
@@ -797,11 +952,21 @@
     "2026-12-08",
     426.0,
     true
+   ],
+   [
+    "2026-12-16",
+    426.0,
+    true
    ]
   ],
   "HDS-WUN1-0TS1876": [
    [
     "2026-12-08",
+    645.0,
+    true
+   ],
+   [
+    "2026-12-16",
     645.0,
     true
    ]
@@ -811,11 +976,21 @@
     "2026-12-08",
     4137.0,
     true
+   ],
+   [
+    "2026-12-16",
+    4137.0,
+    true
    ]
   ],
   "HDS-IEN0-SBFPFUBU153T": [
    [
     "2026-12-08",
+    7119.0,
+    true
+   ],
+   [
+    "2026-12-16",
     7119.0,
     true
    ]
@@ -824,6 +999,15 @@
  "sm_index": [
   {
    "date": "2026-12-08",
+   "all": 538.7,
+   "g5": 558.8,
+   "g4": 530.9,
+   "n": 9,
+   "n5": 2,
+   "n4": 5
+  },
+  {
+   "date": "2026-12-16",
    "all": 538.7,
    "g5": 558.8,
    "g4": 530.9,
@@ -841,6 +1025,83 @@
   "HDS-IEN0-SBFPFUBU153T",
   "HDS-WUN1-0TS2461",
   "HDS-WUN1-0TS2462"
+ ],
+ "pj_watch": [
+  {
+   "pid": 13541197,
+   "name": "Kioxia CD8P-R Series KCD8XPUG15T3 15,36TB",
+   "model": "CD8P",
+   "cap": 15.36,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13541197"
+  },
+  {
+   "pid": 13541209,
+   "name": "Kioxia CD8P-R Series KCD8XPUG3T84 3,84TB SSD",
+   "model": "CD8P",
+   "cap": 3.84,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13541209"
+  },
+  {
+   "pid": 13541125,
+   "name": "Kioxia CD8P-V Series KCD8XPUG12T8 12,8TB SSD",
+   "model": "CD8P",
+   "cap": 12.8,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13541125"
+  },
+  {
+   "pid": 5858433,
+   "name": "Samsung PM9A3 MZQL23T8HCLS 3.84TB",
+   "model": "PM9A3",
+   "cap": 3.84,
+   "url": "https://www.prisjakt.nu/produkt.php?p=5858433"
+  },
+  {
+   "pid": 5859524,
+   "name": "Samsung PM9A3 MZQL27T6HBLA 7.68TB",
+   "model": "PM9A3",
+   "cap": 7.68,
+   "url": "https://www.prisjakt.nu/produkt.php?p=5859524"
+  },
+  {
+   "pid": 13541204,
+   "name": "Kioxia CD8P-R Series KCD8XPUG7T68 7,68TB SSD",
+   "model": "CD8P",
+   "cap": 7.68,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13541204"
+  },
+  {
+   "pid": 13770727,
+   "name": "Solidigm D7 Series D7-P5520 7,68TB",
+   "model": "P5520",
+   "cap": 7.68,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13770727"
+  },
+  {
+   "pid": 13381164,
+   "name": "Crucial Micron 7500 PRO 3,84TB",
+   "model": "7500",
+   "cap": 3.84,
+   "url": "https://www.prisjakt.nu/produkt.php?p=13381164"
+  }
+ ],
+ "capex_last": {
+  "Microsoft": "2026-09-30",
+  "Alphabet": "2026-09-30",
+  "Amazon": "2026-09-30",
+  "Meta": "2026-09-30"
+ },
+ "eco_links": [
+  "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "https://computeexpresslink.org/blog/cxl-consortium-recap-scaling-ai-infrastructure-at-ai-infra-summit-2026-4862/?utm_source=rss&utm_medium=rss&utm_campaign=cxl-consortium-recap-scaling-ai-infrastructure-at-ai-infra-summit-2026",
+  "https://computeexpresslink.org/blog/cxl-gives-ddr4-a-second-life-penguin-solutions-demonstrates-memory-reuse-at-sc26-4883/?utm_source=rss&utm_medium=rss&utm_campaign=cxl-gives-ddr4-a-second-life-penguin-solutions-demonstrates-memory-reuse-at-sc26",
+  "https://computeexpresslink.org/blog/netlist-to-demonstrate-three-cxl-memory-proof-of-concept-designs-at-the-sc26-cxl-pavilion-4906/?utm_source=rss&utm_medium=rss&utm_campaign=netlist-to-demonstrate-three-cxl-memory-proof-of-concept-designs-at-the-sc26-cxl-pavilion",
+  "https://computeexpresslink.org/blog/optimize-memory-tco-with-intel-flat-memory-mode-for-agentic-ai-on-future-xeon-processors-4898/?utm_source=rss&utm_medium=rss&utm_campaign=optimize-memory-tco-with-intel-flat-memory-mode-for-agentic-ai-on-future-xeon-processors",
+  "https://nvmexpress.org/live-migration-architecture?utm_source=rss&utm_medium=rss&utm_campaign=nvme-live-migration-architecture-enabling-migration-for-virtualized-data-centers",
+  "https://nvmexpress.org/why-nvm-express-nvme-open-standards-are-essential-for-storage-in-the-ai-era/?utm_source=rss&utm_medium=rss&utm_campaign=why-nvm-express-nvme-open-standards-are-essential-for-storage-in-the-ai-era",
+  "https://www.opencompute.org/news/2026-ocp-global-summit-by-the-numbers/",
+  "https://www.opencompute.org/news/designing-the-1-mw-ai-rack-inside-ocp-tech-day-at-digital-infrastructure-world-2027/",
+  "https://www.opencompute.org/news/the-infrastructure-challenges-of-ai-data-centers-and-how-ai-could-help-manage-them/"
  ],
  "errors": []
 }
